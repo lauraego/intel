@@ -25,6 +25,7 @@ See https://intel.viralgrowthmedia.ai/sitemap-index.xml and /rss.xml
 - [Scroll Scan Review: What One Customer Said a Month In](https://intel.viralgrowthmedia.ai/blog/scroll-scan-review)
 - [Signs You Are on the Edge of a Timeline Shift](https://intel.viralgrowthmedia.ai/blog/signs-of-a-timeline-shift)
 - [What Is Power vs. Force About? Hawkins' Map and the 200 Line](https://intel.viralgrowthmedia.ai/blog/what-is-power-vs-force-about)
+- [Why Do I Get Visions and Déjà Vu of Things Before They Happen?](https://intel.viralgrowthmedia.ai/blog/why-do-i-get-visions-and-deja-vu-before-things-happen)
 
 ## Business articles (moved to viralgrowthmedia.io)
 - [What Happens When Your Business Runs on AI Agents: 30 Days of Real Numbers](https://viralgrowthmedia.io/business-runs-on-ai-agents/)
