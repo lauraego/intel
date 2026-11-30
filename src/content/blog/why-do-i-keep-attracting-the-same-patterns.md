@@ -3,7 +3,7 @@ title: "Why Do I Keep Attracting the Same People and the Same Patterns?"
 description: "You keep attracting the same people because the same pattern is choosing for you. Here is where it started and how to see it clearly."
 pubDate: 2026-10-13
 cluster: scroll
-related: ["why-do-i-self-sabotage-when-things-go-well", "why-does-the-same-thing-keep-happening-to-me", "what-does-my-name-mean-in-numerology"]
+related: ["why-do-i-self-sabotage-when-things-go-well", "why-does-the-same-thing-keep-happening-to-me", "signs-of-a-timeline-shift"]
 tags: ["repeating patterns", "relationship patterns", "life pattern", "scroll scan"]
 cta: scroll
 faqs:

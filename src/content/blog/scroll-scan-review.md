@@ -3,7 +3,7 @@ title: "Scroll Scan Review: What One Customer Said a Month In"
 description: "A customer ran a Scroll Scan, lived with it for a month, then got on a recorded call. His exact words, what $55 gets you, delivery and the 7-day guarantee."
 pubDate: 2026-11-17
 cluster: scroll
-related: ["why-does-the-same-thing-keep-happening-to-me", "why-do-i-keep-attracting-the-same-patterns", "what-does-my-name-mean-in-numerology"]
+related: ["why-does-the-same-thing-keep-happening-to-me", "why-do-i-keep-attracting-the-same-patterns", "why-do-i-self-sabotage-when-things-go-well"]
 tags: ["scroll scan review", "is scroll scan legit", "laura egocheaga", "viral growth media", "scroll scan"]
 cta: scroll
 faqs:

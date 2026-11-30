@@ -3,7 +3,7 @@ title: "Why Do I Self-Sabotage Right When Things Start Going Well?"
 description: "You self-sabotage when things go well because expansion is the trigger. The old line fires at the same point every time. Here is how to catch it."
 pubDate: 2026-10-13
 cluster: scroll
-related: ["why-do-i-keep-attracting-the-same-patterns", "signs-of-a-timeline-shift", "what-does-my-name-mean-in-numerology"]
+related: ["why-do-i-keep-attracting-the-same-patterns", "signs-of-a-timeline-shift", "why-does-the-same-thing-keep-happening-to-me"]
 tags: ["self sabotage", "self-sabotage patterns", "repeating patterns", "scroll scan"]
 cta: scroll
 faqs:
