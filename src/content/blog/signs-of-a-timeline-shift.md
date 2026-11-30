@@ -3,6 +3,7 @@ title: "Signs You Are on the Edge of a Timeline Shift"
 description: "Recognize the quiet signals that a timeline shift is near."
 pubDate: 2026-11-28
 cluster: scroll
+related: ["why-do-i-self-sabotage-when-things-go-well", "why-does-the-same-thing-keep-happening-to-me", "why-do-i-get-visions-and-deja-vu-before-things-happen"]
 tags: ["signs of a timeline shift", "what does a timeline shift feel like", "why does the shift feel uncomfortable"]
 cta: scroll
 faqs:
@@ -65,7 +66,7 @@ Because the old pattern still works. It just works for a version of you that's a
 
 Your system built that pattern to keep you safe. It got you through something. It paid rent. It protected you from a rejection you couldn't have handled at the time. That pattern isn't your enemy. It's an old employee who doesn't know they got laid off.
 
-The shift asks your nervous system to walk away from a shelter that still has four walls and a roof. Even if the roof leaks. Even if the walls are rotting. Your body doesn't care about the rot. It cares about the shelter.
+The shift asks [your nervous system](/blog/is-the-human-body-electrical) to walk away from a shelter that still has four walls and a roof. Even if the roof leaks. Even if the walls are rotting. Your body doesn't care about the rot. It cares about the shelter.
 
 So the discomfort isn't a sign you're doing it wrong. It's a sign you're doing it right.
 
@@ -87,7 +88,7 @@ The thing that used to ruin your week barely registers.
 
 You feel a quiet boredom with your own reactions. You watch yourself almost spiral and then you don't.
 
-Old triggers still fire. But the charge is gone. You see the pattern and you let it pass instead of letting it own you.
+[Old triggers still fire](/blog/why-do-i-self-sabotage-when-things-go-well). But the charge is gone. You see the pattern and you let it pass instead of letting it own you.
 
 You have less to say. Less to prove. More silence in your day that feels full instead of empty.
 
@@ -123,7 +124,7 @@ Fighting looks like overthinking. Replaying the same decision for the third time
 
 Not fighting looks like putting your attention on what you actually are. Not what you wish you were, not what you think you should be by now.
 
-That's where something like a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) becomes useful. Fifty-five dollars. Eighteen sections decoded from your name, birth data, body, and timeline. It shows you your design. Not someone else's version of what you should want.
+That's where something like a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) becomes useful. Fifty-five dollars. Eighteen sections decoded from your name, birth data, body, and timeline. It shows you your design. Not someone else's version of what you should want. Here is [what's inside a Scroll Scan](/scroll-scan).
 
 You stop guessing. You stop asking the shift for permission.
 

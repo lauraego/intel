@@ -3,6 +3,7 @@ title: "Why Do I Self-Sabotage Right When Things Start Going Well?"
 description: "You self-sabotage when things go well because expansion is the trigger. The old line fires at the same point every time. Here is how to catch it."
 pubDate: 2026-10-13
 cluster: scroll
+related: ["why-do-i-keep-attracting-the-same-patterns", "signs-of-a-timeline-shift", "what-does-my-name-mean-in-numerology"]
 tags: ["self sabotage", "self-sabotage patterns", "repeating patterns", "scroll scan"]
 cta: scroll
 faqs:
@@ -149,11 +150,11 @@ Here is what generic advice can't give you. Your trigger is yours. Your old comm
 
 An action that could belong to anyone won't hold against a pattern this specific.
 
-Your Scroll names your trigger, the old command underneath it, and the new command that replaces it. In words your body recognizes.
+Your Scroll names your trigger, the old command underneath it, and the new command that replaces it. In words your body recognizes. Here is [what's inside a Scroll Scan](/scroll-scan).
 
 You read it and your spine answers before your mind does.
 
-Then you move toward the highest timeline, the line the old pattern kept you from. It is still there.
+Then you move toward the highest timeline, the line the old pattern kept you from. It is still there. These are the [signs you are on the edge of a timeline shift](/blog/signs-of-a-timeline-shift).
 
 <blockquote class="pull"><p>Nothing changes if nothing changes.</p></blockquote>
 

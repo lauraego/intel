@@ -3,6 +3,7 @@ title: "What Is Power vs. Force About? Hawkins' Map and the 200 Line"
 description: "A Power vs. Force summary: David Hawkins' map of consciousness from 20 to 1,000, why 200 is the line, what blind tests found, and who feeds below it."
 pubDate: 2026-11-28
 cluster: scroll
+related: ["is-the-human-body-electrical", "what-happens-at-the-end-of-a-debt-cycle", "why-does-the-same-thing-keep-happening-to-me"]
 tags: ["power vs force", "power vs force summary", "david hawkins", "map of consciousness", "levels of consciousness chart", "hawkins scale", "scroll scan"]
 cta: scroll
 faqs:
@@ -118,7 +119,7 @@ The arm failed the lab. In my experience the body does know. Your stomach drops 
 ## Who feeds below 200: fear, entrainment and the bowl you keep falling back into.
 
 1. **Hawkins named who plays to fear.** "Fear is the favored official tool for control by oppressive totalitarian agencies and regimes," he wrote, and "the media and advertising play to Fear to increase market share." That's not me. That's a psychiatrist, in print. I've got a name for the thing that has to be fed: the mimic. It can't create anything. It copies, and it feeds. Your fear. Your outrage. Your attention at two in the morning. In my experience that energy exchange is the real harvest, and every level below 200 is a feeding level.
-2. **Entrainment keeps you in the bowl.** Hawkins borrowed the word attractor from chaos theory: a pattern a system keeps falling back into, like a ball rolling back to the bottom of the same bowl. He called the pull below 200 "egocentric entrainment." I call that bowl the hijacked timeline. You wake up, you check the phone, the fear lands in your chest before your feet hit the floor, and you're back in the bowl before breakfast. A new routine, a new course, a new morning ritual. Weeks later you're at the bottom again, wondering why.
+2. **Entrainment keeps you in the bowl.** Hawkins borrowed the word attractor from chaos theory: [a pattern a system keeps falling back into](/blog/why-do-i-keep-attracting-the-same-patterns), like a ball rolling back to the bottom of the same bowl. He called the pull below 200 "egocentric entrainment." I call that bowl the hijacked timeline. You wake up, you check the phone, the fear lands in your chest before your feet hit the floor, and you're back in the bowl before breakfast. A new routine, a new course, a new morning ritual. Weeks later you're at the bottom again, wondering why.
 
 
 <figure class="dgf" data-dg="loop_point"><div class="dg" style="aspect-ratio:360/200"><svg viewBox="0 0 360 200" width="360" height="200" role="img" aria-labelledby="dg4" xmlns="http://www.w3.org/2000/svg"><title id="dg4">A loop that repeats: PHONE IN HAND, FEAR IN THE CHEST, BACK IN THE BOWL. Underneath it: THE FEEDING LEVEL.</title><g class="zoom" style="--d:0s;--t:0.6s"><g class="spin" style="transform-origin:180px 105px"><circle cx="180" cy="105" r="52" class="ln red" stroke-dasharray="8 6"/><path d="M232 105 l-8 -10 l16 0 z" fill="#e0453a"/></g></g><text x="180" y="36" text-anchor="middle" class="t-xs pop flashred" style="--d:0.5s;--t:1s">PHONE IN HAND</text><text x="352" y="168" text-anchor="end" class="t-xs pop flashred" style="--d:1.05s;--t:1s">FEAR IN THE CHEST</text><text x="8" y="168" text-anchor="start" class="t-xs pop flashred" style="--d:1.6s;--t:1s">BACK IN THE BOWL</text><circle cx="180" cy="105" r="7" class="ring loopy" stroke="#d9b45a" style="--d:2.3s"/><g class="pop" style="--d:2.2s"><circle cx="180" cy="105" r="7" fill="#d9b45a" class="pulse"/></g><line x1="180" y1="114" x2="180" y2="178" class="ln gold thin draw" pathLength="1" style="--d:2.4s;--t:0.5s"/><text x="180" y="196" text-anchor="middle" class="t-s gold pop" style="--d:2.8s">THE FEEDING LEVEL</text></svg></div><figcaption class="dgcap">Phone, fear, back in the bowl. Every morning, one root.</figcaption></figure>
@@ -169,6 +170,7 @@ No quiz. No coaching call. No subscription. It lands in your inbox in 30 minutes
 - [Is the human body electrical?](https://intel.viralgrowthmedia.ai/blog/is-the-human-body-electrical)
 - [Why does the same thing keep happening to me?](https://intel.viralgrowthmedia.ai/blog/why-does-the-same-thing-keep-happening-to-me)
 - [What is inside a Scroll Scan](https://intel.viralgrowthmedia.ai/scroll-scan)
+- [End of the debt cycle: what Stage 5 means for you](/blog/what-happens-at-the-end-of-a-debt-cycle)
 
 <div class="end-cta-slot"></div>
 

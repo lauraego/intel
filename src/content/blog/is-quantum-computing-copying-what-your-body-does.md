@@ -3,6 +3,7 @@ title: Is quantum computing just a copy of what your body does?
 description: Google, China and CERN are racing to build what your nervous system already does. Your scroll is the original technology.
 pubDate: '2026-11-29'
 cluster: scroll
+related: ["is-the-human-body-electrical", "why-do-i-get-visions-and-deja-vu-before-things-happen", "what-is-power-vs-force-about"]
 tags:
 - quantum
 - timelines
@@ -69,7 +70,7 @@ It feels like a held breath. You know the next choice matters, and your body kno
 
 Most people call that anxiety. I call it the moment the branch is open. The body recognizes the fork first.
 
-Then the old pattern steps in and decides for you. Same identity, same decision, same timeline rebuilt.
+Then the old pattern steps in and decides for you. Same identity, same decision, same timeline rebuilt. That is [why the same thing keeps happening to you](/blog/why-does-the-same-thing-keep-happening-to-me).
 
 ## How does frequency decide which reality you live in?
 
@@ -77,7 +78,7 @@ I said: "Your frequency determines which one you're tuned to. The higher your co
 
 Then I translated it: "The more aligned your nervous system is with your scroll, the faster reality bends to your will."
 
-Coherence isn't a mood. It's your breath, your spine, your throat, your hands all saying the same thing at the same time. When they split, the timeline splits with them.
+Coherence isn't a mood. It's your breath, your spine, your throat, your hands all saying the same thing at the same time. When they split, the timeline splits with them. The measured side of that is in [is the human body electrical](/blog/is-the-human-body-electrical).
 
 ## Why doesn't speed matter?
 
@@ -91,7 +92,7 @@ You don't need any of that. You're self-aware tech. You were built to override t
 
 Your nervous system. I said it in the caption: "And the only thing stopping reality from bending? Your nervous system hasn't caught up to your memory yet."
 
-The memory is already there. I call them scroll codes. I said it: "You carry scroll codes in your spine." The body recognizes the pattern before the mind has language for it.
+The memory is already there. I call them scroll codes. I said it: "You carry scroll codes in your spine." The body recognizes the pattern before the mind has language for it. That memory is what your Scroll reads, and here is [what's inside a Scroll Scan](/scroll-scan).
 
 So the upgrade you've needed was never mechanical. I said it: "Every upgrade you've ever needed was emotional, not mechanical."
 

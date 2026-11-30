@@ -3,6 +3,7 @@ title: "Why Does the Same Thing Keep Happening to Me?"
 description: "Different city, different people, same ending. The loop that keeps the same situation finding you, why it is so predictable, and how seeing it first breaks it."
 pubDate: 2026-11-17
 cluster: scroll
+related: ["why-do-i-keep-attracting-the-same-patterns", "why-do-i-self-sabotage-when-things-go-well", "scroll-scan-review"]
 tags: ["why does the same thing keep happening to me", "repeating patterns", "free will", "behavior prediction", "scroll scan"]
 cta: scroll
 faqs:
@@ -38,7 +39,7 @@ I'm Laura Egocheaga, founder of Viral Growth Media. I spend my days exposing how
 ## Predict. Add a stimulus. Shift the outcome.
 
 1. **In my experience, prediction alone does not control anyone.** Control starts when a system that knows what you will do next adds a nudge beforehand, and decides the outcome for you.
-2. **In my experience, that is the moment free will dies.** Not when the AI gets smart. When prediction closes the loop with intervention. And the most accurate predictor of you is not an algorithm. It is your own pattern: the same relationship with a new face, money that comes close and slips, progress then sabotage.
+2. **In my experience, that is the moment free will dies.** Not when the AI gets smart. When prediction closes the loop with intervention. And the most accurate predictor of you is not an algorithm. It is your own pattern: the same relationship with a new face, money that comes close and slips, [progress then sabotage](/blog/why-do-i-self-sabotage-when-things-go-well).
 
 <figure class="dgf" data-dg="loop_point"><div class="dg" style="aspect-ratio:360/200"><svg viewBox="0 0 360 200" width="360" height="200" role="img" aria-labelledby="dg1" xmlns="http://www.w3.org/2000/svg"><title id="dg1">A loop that repeats: PREDICT, SHIFT THE OUTCOME, ADD A STIMULUS. Underneath it: WHO CHOOSES?.</title><g class="zoom" style="--d:0s;--t:0.6s"><g class="spin" style="transform-origin:180px 105px"><circle cx="180" cy="105" r="52" class="ln red" stroke-dasharray="8 6"/><path d="M232 105 l-8 -10 l16 0 z" fill="#e0453a"/></g></g><text x="180" y="36" text-anchor="middle" class="t-xs pop flashred" style="--d:0.5s;--t:1s">PREDICT</text><text x="352" y="168" text-anchor="end" class="t-xs pop flashred" style="--d:1.05s;--t:1s">SHIFT THE OUTCOME</text><text x="8" y="168" text-anchor="start" class="t-xs pop flashred" style="--d:1.6s;--t:1s">ADD A STIMULUS</text><circle cx="180" cy="105" r="7" class="ring loopy" stroke="#d9b45a" style="--d:2.3s"/><g class="pop" style="--d:2.2s"><circle cx="180" cy="105" r="7" fill="#d9b45a" class="pulse"/></g><line x1="180" y1="114" x2="180" y2="178" class="ln gold thin draw" pathLength="1" style="--d:2.4s;--t:0.5s"/><text x="180" y="196" text-anchor="middle" class="t-s gold pop" style="--d:2.8s">WHO CHOOSES?</text></svg></div><figcaption class="dgcap">Three steps. One question decides which way they run.</figcaption></figure>
 
@@ -111,6 +112,7 @@ Eight sections, from your relationship loop and money pattern to your self-sabot
 - [Why do I keep attracting the same patterns?](https://intel.viralgrowthmedia.ai/blog/why-do-i-keep-attracting-the-same-patterns)
 - [Is the human body electrical?](https://intel.viralgrowthmedia.ai/blog/is-the-human-body-electrical)
 - [What is inside a Scroll Scan](https://intel.viralgrowthmedia.ai/scroll-scan)
+- [Scroll Scan reviews: 461 Whop ratings, good and bad](/scroll-scan/reviews)
 
 <div class="end-cta-slot"></div>
 

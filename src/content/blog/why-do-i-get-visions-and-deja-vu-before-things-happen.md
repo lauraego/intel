@@ -3,6 +3,7 @@ title: Why Do I Get Visions and Déjà Vu of Things Before They Happen?
 description: Visions, déjà vu, memories that hit before the moment. I call it the return signal. Here is what it is and what your body is telling you.
 pubDate: '2026-11-29'
 cluster: scroll
+related: ["is-quantum-computing-copying-what-your-body-does", "signs-of-a-timeline-shift", "is-the-human-body-electrical"]
 tags:
 - scroll
 - return signal
@@ -95,13 +96,13 @@ I said it in the reel:
 
 > "We're not remembering who we are, we're downloading who we already became."
 
-When you stop making decisions from the old pattern and start moving toward the line you already completed, the mimic loses its grip. That's the highest timeline. It's the line you move toward once the old loop is visible.
+When you stop making decisions from the old pattern and start moving toward the line you already completed, the mimic loses its grip. That's the highest timeline. It's the line you move toward once the old loop is visible. Here are the [signs you are on the edge of a timeline shift](/blog/signs-of-a-timeline-shift).
 
 ## Why do the same patterns keep repeating if the future is calling?
 
 Because two signals are running at once. One is the old pattern. The other is the return signal.
 
-The old pattern is the same relationship in a different person. Money that comes close, then slips. Progress, then sabotage right before expansion. Your body contracts right as the door opens.
+The old pattern is the same relationship in a different person. Money that comes close, then slips. Progress, then [sabotage right before expansion](/blog/why-do-i-self-sabotage-when-things-go-well). Your body contracts right as the door opens.
 
 Those aren't separate problems. They're signals of one operating pattern. The same identity making decisions rebuilds the same timeline. More strategy didn't hold because the problem was never information.
 
@@ -125,7 +126,7 @@ The second you remember backwards, you leave the matrix and enter the Scroll. Th
 
 The Scroll is who you are. The pattern is not your identity. The exit is changing yourself.
 
-If you want to see exactly where your timeline got hijacked and what you were destined to be, that's what the Scroll Scan is for. It runs on four coordinates you submit after checkout, locked before any of your patterns formed, so no mimic can edit them. It draws on ancient numerology and ancient astrology. It's $55, one time. It's not a course, not a coaching call, not a subscription.
+If you want to see exactly where your timeline got hijacked and what you were destined to be, that's what the Scroll Scan is for. It runs on four coordinates you submit after checkout, locked before any of your patterns formed, so no mimic can edit them. It draws on ancient numerology and ancient astrology. It's $55, one time. It's not a course, not a coaching call, not a subscription. Here is [what's inside a Scroll Scan](/scroll-scan).
 
 Memory is not behind you. It's coming from the future you built. And that future is arriving now, in reverse.
 

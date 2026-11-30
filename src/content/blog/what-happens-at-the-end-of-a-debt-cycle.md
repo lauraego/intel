@@ -3,6 +3,7 @@ title: "End of the Debt Cycle: What Stage 5 Means for You"
 description: "Glenn Beck said on Dec 2, 2025 that every major power hit the debt cycle peak at once. His exact words, what he says history shows, and what it means for you."
 pubDate: 2026-11-17
 cluster: scroll
+related: ["what-is-power-vs-force-about", "signs-of-a-timeline-shift", "why-does-the-same-thing-keep-happening-to-me"]
 tags: ["debt cycle", "global reset", "glenn beck", "financial reset", "survival mode", "scroll scan"]
 cta: scroll
 faqs:
@@ -84,7 +85,7 @@ Every Scroll comes with grounding protocols for exactly this, the moment your bo
 
 ## The reset you actually control: the point your own timeline was taken.
 
-1. **Your loops are not separate problems.** The same relationship with a new face. Money that comes close, then your body contracts. Progress, then sabotage right before expansion. In my work, they trace back to one exact point. And in a reset, the big calls about savings, debt, work and where you live get made by whatever is driving. If the pattern is driving, it makes them for you.
+1. **Your loops are not separate problems.** The same relationship with a new face. Money that comes close, then your body contracts. Progress, then [sabotage right before expansion](/blog/why-do-i-self-sabotage-when-things-go-well). In my work, they trace back to one exact point. And in a reset, the big calls about savings, debt, work and where you live get made by whatever is driving. If the pattern is driving, it makes them for you.
 2. **Nothing you tried could see that point.** Every quiz, test and journal asked the pattern about itself. The pattern graded its own homework. The Scroll Scan never asks it a question. I call the method Timeline Reconstruction Mapping.
 
 <figure class="dgf" data-dg="timeline_cut"><div class="dg" style="aspect-ratio:360/200"><svg viewBox="0 0 360 200" width="360" height="200" role="img" aria-labelledby="dg5" xmlns="http://www.w3.org/2000/svg"><title id="dg5">THE TIMELINE YOU CAME IN WITH, cut at ONE EXACT POINT, then THE LOOP SINCE. The dashed line shows where it was headed.</title><text x="12" y="34" class="t-s pop" style="--d:0s">THE TIMELINE YOU CAME IN WITH</text><line x1="12" y1="100" x2="170" y2="100" class="ln gold draw lin" pathLength="1" style="--d:0.2s;--t:1s"/><circle cx="12" cy="100" r="5" fill="#fff6d8" class="trav" style="--d:0.2s;--t:1s;--x:160px"/><line x1="176" y1="100" x2="340" y2="100" class="ln ghost fade" pathLength="1" stroke-dasharray="0.02 0.02" style="--d:2.9s;--t:0.8s"/><circle cx="176" cy="100" r="9" class="ring" stroke="#e0453a" style="--d:1.2s"/><g class="slam" style="--d:1.15s;--t:0.45s"><circle cx="176" cy="100" r="9" fill="#e0453a"/><line x1="166" y1="84" x2="186" y2="116" stroke="#000" stroke-width="3"/></g><text x="176" y="140" text-anchor="middle" class="t-s red pop" style="--d:1.3s">ONE EXACT POINT</text><path d="M190 100 C 215 60, 245 60, 255 100 S 300 140, 300 100 S 270 60, 255 100 S 225 140, 210 100" class="ln red draw" pathLength="1" style="--d:1.5s;--t:1.3s"/><path d="M190 100 C 215 60, 245 60, 255 100 S 300 140, 300 100 S 270 60, 255 100 S 225 140, 210 100" class="ln hot run" pathLength="1" style="--d:2.8s;--t:1.8s"/><text x="348" y="60" text-anchor="end" class="t-s red pop" style="--d:1.9s">THE LOOP SINCE</text><text x="340" y="188" text-anchor="end" class="t-s gold pop" style="--d:3.2s">WHERE IT WAS HEADED</text></svg></div><figcaption class="dgcap">In my experience, your timeline was not taken all at once. It was taken at one exact point.</figcaption></figure>
@@ -114,6 +115,8 @@ No quiz, no coaching call, no course. It lands in your inbox in 30 minutes or le
 - [Is the human body electrical?](https://intel.viralgrowthmedia.ai/blog/is-the-human-body-electrical)
 - [Why does the same thing keep happening to me?](https://intel.viralgrowthmedia.ai/blog/why-does-the-same-thing-keep-happening-to-me)
 - [What is inside a Scroll Scan](https://intel.viralgrowthmedia.ai/scroll-scan)
+- [What is Power vs. Force about?](/blog/what-is-power-vs-force-about)
+- [Signs you are on the edge of a timeline shift](/blog/signs-of-a-timeline-shift)
 
 <div class="end-cta-slot"></div>
 

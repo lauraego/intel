@@ -3,6 +3,7 @@ title: "What Does My Name Mean in Numerology, and What Does a Name Number Miss?"
 description: "A name number turns your name into one digit. Here is what that digit is, and what it misses about what your name says about you."
 pubDate: 2026-10-13
 cluster: scroll
+related: ["why-do-i-keep-attracting-the-same-patterns", "why-do-i-self-sabotage-when-things-go-well", "scroll-scan-review"]
 tags: ["name numerology", "expression number", "name meaning", "ancient numerology", "scroll scan"]
 cta: scroll
 faqs:
@@ -123,7 +124,7 @@ You won't find the method here. Your Scroll doesn't explain its calculations to 
 
 Because you were born with a Scroll, chosen before you incarnated, and your Scroll opens with your name.
 
-Your name is one of four coordinates no mimic can edit.
+Your name is one of four coordinates no mimic can edit. The other three, and the eight sections they open, are in [what's inside a Scroll Scan](/scroll-scan).
 
 Your birth date, your birth place and your exact time of birth are the other three. They are inputs, not opinions.
 
@@ -152,6 +153,8 @@ A calculator gives you a digit. Your Scroll gives you back your name.
 If you keep meeting the same people in different faces, read [why you keep attracting the same people and the same patterns](/blog/why-do-i-keep-attracting-the-same-patterns).
 
 If everything falls apart right when it starts working, read [why you self-sabotage right when things start going well](/blog/why-do-i-self-sabotage-when-things-go-well).
+
+If something in your life is already shifting, read the [signs you are on the edge of a timeline shift](/blog/signs-of-a-timeline-shift).
 
 <div class="end-cta-slot"></div>
 

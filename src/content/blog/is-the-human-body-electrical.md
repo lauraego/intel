@@ -3,6 +3,7 @@ title: "Is the Human Body Electrical? What Minus 70 mV Means"
 description: "Your nerve cells rest at about minus 70 millivolts and your gut talks to your brain through the vagus nerve. Why the same pattern keeps replaying, and where it started."
 pubDate: 2026-11-17
 cluster: scroll
+related: ["is-quantum-computing-copying-what-your-body-does", "why-does-the-same-thing-keep-happening-to-me", "what-is-power-vs-force-about"]
 tags: ["is the human body electrical", "resting membrane potential", "vagus nerve", "dna antenna", "repeating patterns", "scroll scan"]
 cta: scroll
 faqs:
@@ -73,7 +74,7 @@ Every Scroll comes with grounding protocols, simple daily practices I use to com
 ## Why you keep making the same choice.
 
 1. **The biology shapes the choice.** In my experience, a tired, dry, scared body reaches for the familiar. You choose your timeline, but the body decides which choices even feel possible.
-2. **The familiar has a shape.** The same relationship with a new face. Money that comes close, then your body contracts. Progress, then sabotage right before expansion.
+2. **The familiar has a shape.** The same relationship with a new face. Money that comes close, then your body contracts. Progress, then [sabotage right before expansion](/blog/why-do-i-self-sabotage-when-things-go-well).
 
 <figure class="dgf" data-dg="loop_point"><div class="dg" style="aspect-ratio:360/200"><svg viewBox="0 0 360 200" width="360" height="200" role="img" aria-labelledby="dg3" xmlns="http://www.w3.org/2000/svg"><title id="dg3">A loop that repeats: SAME PERSON, NEW FACE, MONEY COMES CLOSE, PROGRESS, THEN SABOTAGE. Underneath it: THE POINT IT ALL STARTED.</title><g class="zoom" style="--d:0s;--t:0.6s"><g class="spin" style="transform-origin:180px 105px"><circle cx="180" cy="105" r="52" class="ln red" stroke-dasharray="8 6"/><path d="M232 105 l-8 -10 l16 0 z" fill="#e0453a"/></g></g><text x="180" y="36" text-anchor="middle" class="t-xs pop flashred" style="--d:0.5s;--t:1s">SAME PERSON, NEW FACE</text><text x="352" y="168" text-anchor="end" class="t-xs pop flashred" style="--d:1.05s;--t:1s">MONEY COMES CLOSE</text><text x="8" y="168" text-anchor="start" class="t-xs pop flashred" style="--d:1.6s;--t:1s">PROGRESS, THEN SABOTAGE</text><circle cx="180" cy="105" r="7" class="ring loopy" stroke="#d9b45a" style="--d:2.3s"/><g class="pop" style="--d:2.2s"><circle cx="180" cy="105" r="7" fill="#d9b45a" class="pulse"/></g><line x1="180" y1="114" x2="180" y2="178" class="ln gold thin draw" pathLength="1" style="--d:2.4s;--t:0.5s"/><text x="180" y="196" text-anchor="middle" class="t-s gold pop" style="--d:2.8s">THE POINT IT ALL STARTED</text></svg></div><figcaption class="dgcap">It looks like three problems. It is one loop.</figcaption></figure>
 
@@ -115,6 +116,7 @@ One time, $55. No subscription. It lands in your inbox in 30 minutes or less.
 
 - [Why does the same thing keep happening to me?](https://intel.viralgrowthmedia.ai/blog/why-does-the-same-thing-keep-happening-to-me)
 - [Why do I keep attracting the same patterns?](https://intel.viralgrowthmedia.ai/blog/why-do-i-keep-attracting-the-same-patterns)
+- [Is quantum computing just a copy of what your body does?](/blog/is-quantum-computing-copying-what-your-body-does)
 - [What is inside a Scroll Scan](https://intel.viralgrowthmedia.ai/scroll-scan)
 
 <div class="end-cta-slot"></div>

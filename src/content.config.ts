@@ -10,6 +10,7 @@ const blog = defineCollection({
     updatedDate: z.coerce.date().optional(),
     cluster: z.enum(['scroll', 'ai-infrastructure']),
     tags: z.array(z.string()).default([]),
+    related: z.array(z.string()).optional(), // slugs for the "Read next" block (internal linking 2026-11-30)
     faqs: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     cta: z.enum(['scroll', 'operator']).default('scroll'),
     // Article redesign (Laura approved 2026-11-11)

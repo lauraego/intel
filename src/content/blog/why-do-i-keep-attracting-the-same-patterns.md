@@ -3,6 +3,7 @@ title: "Why Do I Keep Attracting the Same People and the Same Patterns?"
 description: "You keep attracting the same people because the same pattern is choosing for you. Here is where it started and how to see it clearly."
 pubDate: 2026-10-13
 cluster: scroll
+related: ["why-do-i-self-sabotage-when-things-go-well", "why-does-the-same-thing-keep-happening-to-me", "what-does-my-name-mean-in-numerology"]
 tags: ["repeating patterns", "relationship patterns", "life pattern", "scroll scan"]
 cta: scroll
 faqs:
@@ -39,7 +40,7 @@ Or they need you to carry them. Or they go quiet the moment you ask for somethin
 
 And your chest tightens. The exact same way it did last time.
 
-That tightening is recognition. Your body knows this scene before your mind admits it. It has watched this movie before. It knows how it ends.
+That tightening is recognition. Your body knows this scene before your mind admits it. It has watched this movie before. It knows how it ends. The signals it runs on are measurable, and I break them down in [is the human body electrical](/blog/is-the-human-body-electrical).
 
 <blockquote class="pull"><p>Same relationship pattern. Different person.</p></blockquote>
 
@@ -115,7 +116,7 @@ Because the problem was never information. You know what a good relationship loo
 
 And you still say yes to the same person in a new body.
 
-If the same identity keeps making the decisions, the same timeline keeps rebuilding itself.
+If the same identity keeps making the decisions, the same timeline keeps rebuilding itself. That is [why the same thing keeps happening to you](/blog/why-does-the-same-thing-keep-happening-to-me).
 
 Most people fix the symptom. They change the partner. The city. The job.
 
@@ -133,7 +134,7 @@ The answers come back in the pattern's own voice. You end up with a beautifully 
 
 The Scroll Scan doesn't ask you who you are.
 
-It reads four coordinates no mimic can edit: your name, your birth date, your birth place and your exact time of birth.
+It reads four coordinates no mimic can edit: your name, your birth date, your birth place and your exact time of birth. Here is [what's inside a Scroll Scan](/scroll-scan).
 
 Inputs, not answers the pattern gives about itself. That is what makes it a clean mirror.
 

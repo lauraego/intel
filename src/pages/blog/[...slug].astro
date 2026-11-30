@@ -29,8 +29,10 @@ const [beforeEnd, endHtml = ''] = html.split(END);
 const [bodyA, bodyB = ''] = beforeEnd.split(MID);
 const words = (d.answer.join(' ') + ' ' + html.replace(/<[^>]+>/g, ' ')).split(/\s+/).filter(Boolean).length;
 const minutes = Math.max(1, Math.round(words / 230));
-const related = all.filter((p) => p.id !== post.id && p.data.cluster === d.cluster)
-  .sort((a, b) => b.data.pubDate - a.data.pubDate).slice(0, 3);
+// Read next: hand-picked related slugs first (frontmatter `related`), then newest in the same cluster.
+const picked = (d.related ?? []).map((s) => all.find((p) => p.id === s)).filter(Boolean);
+const related = [...picked, ...all.filter((p) => p.id !== post.id && p.data.cluster === d.cluster && !picked.includes(p))
+  .sort((a, b) => b.data.pubDate - a.data.pubDate)].slice(0, 3);
 ---
 <Base title={d.title} description={d.description}
       article={{ pubDate: d.pubDate.toISOString(), updatedDate: d.updatedDate?.toISOString() }}
