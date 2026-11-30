@@ -91,6 +91,7 @@ It lands in your inbox in 30 minutes or less.
 
 ## Read next
 
+- [Scroll Scan reviews: 461 Whop ratings, good and bad](https://intel.viralgrowthmedia.ai/scroll-scan/reviews)
 - [What is inside a Scroll Scan](https://intel.viralgrowthmedia.ai/scroll-scan)
 - [Why does the same thing keep happening to me?](https://intel.viralgrowthmedia.ai/blog/why-does-the-same-thing-keep-happening-to-me)
 - [Is the human body electrical?](https://intel.viralgrowthmedia.ai/blog/is-the-human-body-electrical)

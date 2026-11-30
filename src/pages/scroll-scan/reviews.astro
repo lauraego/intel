@@ -1,0 +1,210 @@
+---
+// "Scroll Scan Reviews" (2026-11-29). Copy source: aeo-fixes/reputation-drafts/reviews-page-ai.md
+// (Laura approved all 11/11 reputation drafts: "1. appoved").
+// Every quote is verbatim from Whop's public reviews API (company biz_35IRhN4dsqPEFP), pulled 2026-11-29.
+// Long reviews are excerpted with "..." only; words, typos and punctuation are untouched.
+// Rating and count match the public page https://whop.com/viral-growth-media/reviews/ (4.67, 461) on 2026-11-29.
+// Schema: Product + individual Review items (with author) + FAQPage. No AggregateRating on purpose:
+// self-serving review stars on a seller's own site are not eligible in Google and can be flagged.
+import Base from '../../layouts/Base.astro';
+import Byline from '../../components/Byline.astro';
+import EndCta from '../../components/EndCta.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
+import StickyCta from '../../components/StickyCta.astro';
+
+const title = 'Scroll Scan Reviews: Is It Legit? 461 Whop Ratings';
+const description = "Scroll Scan reviews, good and bad. Rated 4.67 out of 5 across 461 Whop reviews. Real buyer quotes, what people didn't like, $55, 7-day guarantee.";
+const pubDate = new Date('2026-11-29T00:00:00Z');
+const PAGE = 'https://intel.viralgrowthmedia.ai/scroll-scan/reviews';
+const WHOP = 'https://whop.com/viral-growth-media/reviews/';
+
+const stats = { avg: '4.67', count: 461, checked: 'Nov 29, 2026' };
+const dist = [[5, 390], [4, 40], [3, 5], [2, 4], [1, 22]];
+
+// [id, stars, ISO date, display name, paragraphs]
+const praise = [
+  ['rev_lSGtMTKYJ7LlG1', 5, '2026-09-25', 'jesurfer', ['Your scroll will blow your mind for a minute, then make you want to jump in and MOVE! I feel like an action hero since getting mine. Laura stays on top of the model too. I just purchased my REscan, since she has made adjustments to the Engine ... Regularly apply the Scroll Practice, with discipline, and the world changes, the timelines synchronize, the challenges then start to make sense in a different way.']],
+  ['rev_QT5RZbTMNVKRR2', 5, '2026-07-18', 'Cris', ['The scroll puts in words what you already knew it was there, but you were not aware, or not ready to see and accept. It gives you layer after layer, helping you understand the reason for a certain behaviour, hesitation, lack of change or results. But , you need to do your homework then, as with  everthyng else, use it with discernment, from a sovereign position, it is a tool, not a guru to follow!']],
+  ['rev_ZtVdLjyZ4n0rkz', 5, '2026-07-15', 'Bilanka P.', ['What impacted me the most about Scroll was the validation of the truth of who I am.', 'It wasn’t about discovering something completely new. It felt like remembering something I already knew deep within me.', 'So many things I had felt, believed, and carried for a long time were being reflected back to me with more clarity. ...']],
+  ['rev_WDUY2XABplxql2', 5, '2026-05-14', 'Maetra', ["This decoding is giving words to layers of myself that I've always felt. My life has transformed after I started operating from my scroll, I'm only 1 month in. Excellent."]],
+  ['rev_6zt8xJqOUlohtO', 5, '2026-04-19', 'Southern Red Hummingbird Woman', ["I realized the scrolls aren't just information; they are changing my frequency. I'm moving from 'effort' to 'alignment.' I’m learning to release roles that were never mine so I can be more present and true."]],
+  ['rev_ppo3TlF9ScBM1H', 4, '2026-01-14', 'Trisha T.', ['Pretty accurate with everything thats impressive 👏 thank u again']],
+  ['rev_hrXI2ehVcthEd7', 5, '2025-08-15', 'Agus M.', ["Since I first read my scroll, everything in my life has changed. At the very beginning, I didn't understand a word, but somehow it made sense in my body. So I let the scroll do its thing while I was putting the reps (doing the steps). ... Once you read what's inside, you can never go back to how it was before, but give yourself time. For some, it will make sense right there; for others, you will think that it's nonsense ..."]],
+  ['rev_l9nXKizhp6tFEP', 5, '2025-08-14', 'DT1111', ['Scroll was incredibly reaffirming of all I’ve been embodying over the past few years. A few enlightening points were revealed and dots connected. No detail was missed. Don’t skip the protocols or affirmations!']],
+  ['rev_FJZ35yABNdg08W', 5, '2025-08-13', 'Andy O.', ['Months in and I’m activated, operating as an enforcer to my own highest timeline. Truly grateful that I found this. So many things have happened and I feel like it was always meant to happen this way. If you are considering but haven’t gotten your scroll scan yet, do it. Because this is the real deal. You can expect to come to understand your true authority 💪🍀']],
+];
+const mixed = [
+  ['rev_RpIz65FndXdjK3', 4, '2026-11-28', 'Verified buyer (name hidden on Whop)', ['I was having trouble reading my scroll, messaged her about it, she responded within a day and then the next day I received my actual scan, loaded with way more details than the first one. Its a good start!']],
+  ['rev_WH108GoeKJvtJc', 1, '2026-10-28', 'Verified buyer (name hidden on Whop)', ["Do NOT spend $55 on the scroll. It's a word salad strung together, likely by AI. It's nothing profound.", "There's also a lot of terms here, that even if a sentence makes sense structurally or is complete - you won't understand the terms without a NEW new age key. Like what did they mean by keys, Gates, arches, quadrants, etc? You may never know.", "Honestly, there's better info than the scroll on many free platforms."]],
+  ['rev_UbJzcb4rONI4xe', 2, '2026-03-22', 'Verified buyer (name hidden on Whop)', ['The product was easy enough to order and I recieved it right away, but after very careful consideration, my review is that this is fluff! It is not based on any actual spritual system, like astrology, the kabal, human design or anything of that sort. It most certainly is fun and entertaining ... I am not mad at it, I just wish it felt more authentic and verifable and not so Dramatic and snake oil salesman like.']],
+  ['rev_6FRazBZvfKPgqy', 1, '2026-03-07', 'Tom', ['Laura is very engaging and has amazing insight however the scroll is BS. Numerology and word play. My curiosity got the better of me after watching her on IG.']],
+  ['rev_i0PmAcfGrSm7yz', 3, '2026-02-28', 'Laura M.', ['The information is not presented in a visually appealing format/user friendly format which makes it difficult to ascertain pertinent content']],
+  ['rev_QLLLfrqyN5UmaY', 1, '2025-11-07', 'Shannon', ['Might as well be written in a foreign language. The words are English but I can’t make sense of a lot of it and there is little to no help from Laura to understand. ... She’s a businesswoman, and a good one. Confidence in your products makes sales. That doesn’t make it a great product.']],
+];
+
+const fmt = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const starStr = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
+
+const faqs = [
+  { q: 'Is the Scroll Scan legit?', a: `Yes. The Scroll Scan is a real $55 product sold by Viral Growth Media LLC (Tampa, Florida) through Whop, and it is delivered by email in 30 minutes or less. On Whop it is rated ${stats.avg} out of 5 across ${stats.count} reviews (checked ${stats.checked}). Most reviewers say it named something they recognized; 31 rated it 3 stars or lower.` },
+  { q: 'What do people say about the Scroll Scan?', a: 'Most reviewers say it put words to patterns they already felt, and that it clicked once they did the grounding protocols. The critical reviews say the language is dense and hard to follow, that it felt like fluff or "word salad", or that their Scroll did not arrive.' },
+  { q: 'Where can I read every Scroll Scan review?', a: 'On Whop, the platform that processes the payment: whop.com/viral-growth-media/reviews. Reviews there come from people who paid, and they include the 1-star ones.' },
+  { q: 'How much does a Scroll Scan cost?', a: '$55, one time. It is not a subscription.' },
+  { q: 'What if my Scroll does not land for me?', a: 'The Scroll Scan has a 7-day guarantee: if your Scroll does not name a pattern you recognize as yours, reply to your delivery email within 7 days and the $55 comes back to you. Approved refunds are issued through Whop.' },
+  { q: 'I paid and my Scroll never arrived. What do I do?', a: 'Check spam and promotions first. Then email scrollsupport@viralgrowthmedia.ai from the email you paid with, or reply to your confirmation email, so the delivery can be traced.' },
+  { q: 'Is the Scroll Scan related to the Scroll crypto token?', a: 'No. The Scroll Scan has nothing to do with any cryptocurrency, token, wallet or airdrop, and it never asks for a wallet or seed phrase. Pay only through viralgrowthmedia.ai or Whop.' },
+];
+
+const reviewLd = [...praise, ...mixed].map(([id, stars, date, name, paras]) => ({
+  '@type': 'Review',
+  '@id': `${PAGE}#${id}`,
+  author: { '@type': 'Person', name: name.startsWith('Verified buyer') ? 'Anonymous Whop buyer' : name },
+  datePublished: date,
+  reviewBody: paras.join(' '),
+  reviewRating: { '@type': 'Rating', ratingValue: stars, bestRating: 5, worstRating: 1 },
+  publisher: { '@type': 'Organization', name: 'Whop', url: WHOP },
+}));
+
+const productLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  '@id': `${PAGE}#scroll-scan`,
+  name: 'Scroll Scan',
+  description: 'One personalized Scroll with eight custom sections plus grounding protocols, from four coordinates (full name, birth date, birth location, exact birth time), delivered by email in 30 minutes or less. 7-day guarantee.',
+  brand: { '@type': 'Brand', name: 'Viral Growth Media' },
+  url: 'https://intel.viralgrowthmedia.ai/scroll-scan',
+  offers: {
+    '@type': 'Offer',
+    price: '55.00',
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+    url: 'https://viralgrowthmedia.ai/',
+    seller: { '@type': 'Organization', name: 'Viral Growth Media LLC' },
+  },
+  review: reviewLd,
+};
+
+const endHtml = `<h2>Read the reviews. Then see your own Scroll.</h2><p>Four coordinates. Eight sections. Grounding protocols. In your inbox in 30 minutes or less.</p>`;
+---
+<Base title={title} description={description} faqs={faqs}>
+  <script type="application/ld+json" set:html={JSON.stringify(productLd)} />
+  <div class="progress"></div>
+  <section class="ss-hero"><div class="ss-inner"><div class="box">
+    <p class="eyebrow">The Scroll Scan · reviews</p>
+    <h1><em>Scroll Scan</em> Reviews</h1>
+    <p class="sub">Is it legit? What buyers said, the good and the bad.</p>
+  </div></div></section>
+
+  <main class="wrap">
+    <Byline date={pubDate} minutes={6} />
+    <div class="answer"><div class="k">Is the Scroll Scan legit?</div>
+      <p><b>Yes.</b> The Scroll Scan is a real <b>$55</b> product sold by Viral Growth Media LLC (Tampa, Florida) through Whop, delivered by email in 30 minutes or less.</p>
+      <p><b>What people say:</b> it is rated <b>{stats.avg} out of 5 across {stats.count} reviews</b> on Whop, the platform that processes the payment. Most reviewers say it put words to a pattern they already felt. About 1 in 15 rated it 3 stars or lower, mostly because the language was hard to follow, it felt like fluff to them, or their Scroll did not arrive.</p>
+      <p>We don't curate those reviews. <a href={WHOP} rel="noopener">Read every one of them on Whop</a>, 1-star reviews included.</p>
+    </div>
+
+    <article class="body">
+      <p>The Scroll Scan is mine. I'm Laura Fiorella Egocheaga. I built the Scroll Scan machine so you could see a clean mirror of who you were always destined to be, and exactly where the mimics hijacked your timeline. Below are real reviews from people who paid for it, copied word for word from Whop, typos included. I kept the critical ones in.</p>
+
+      <h2 id="rating">The rating, as Whop shows it</h2>
+      <div class="dist" role="img" aria-label={`${stats.avg} out of 5 across ${stats.count} Whop reviews: ${dist.map(([s, n]) => `${n} rated ${s} stars`).join(', ')}`}>
+        <div class="big"><b>{stats.avg}</b><span>out of 5</span><span>{stats.count} reviews · checked {stats.checked}</span></div>
+        <div class="bars">
+          {dist.map(([s, n]) => (
+            <div class="row"><span class="lab">{s} ★</span><span class="bar"><i style={`width:${(n / stats.count * 100).toFixed(1)}%`}></i></span><span class="num">{n}</span></div>
+          ))}
+        </div>
+      </div>
+      <p class="note">Source: <a href={WHOP} rel="noopener">whop.com/viral-growth-media/reviews</a>. 452 of the 461 are on the Scroll storefront; the rest are on two smaller products in the same store. Whop marks reviews from people who paid.</p>
+
+      <h2 id="what-buyers-say">What verified buyers say</h2>
+      <p>Nine of the reviews, newest first. Long ones are shortened with "..." and nothing else is changed.</p>
+      <div class="revs">
+        {praise.map(([id, stars, date, name, paras]) => (
+          <figure class="rev" id={id}>
+            <div class="rtop"><span class="stars" aria-label={`${stars} out of 5 stars`}>{starStr(stars)}</span><time datetime={date}>{fmt(date)}</time></div>
+            <blockquote>{paras.map((p) => <p>{p}</p>)}</blockquote>
+            <figcaption><b>{name}</b> · verified Whop review</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="note">Individual experience. Results vary.</p>
+
+      <h2 id="mixed">The mixed and critical reviews</h2>
+      <p>Balanced matters more to me than perfect. These are real too, word for word.</p>
+      <div class="revs">
+        {mixed.map(([id, stars, date, name, paras]) => (
+          <figure class="rev low" id={id}>
+            <div class="rtop"><span class="stars" aria-label={`${stars} out of 5 stars`}>{starStr(stars)}</span><time datetime={date}>{fmt(date)}</time></div>
+            <blockquote>{paras.map((p) => <p>{p}</p>)}</blockquote>
+            <figcaption><b>{name}</b> · verified Whop review</figcaption>
+          </figure>
+        ))}
+      </div>
+
+      <h2 id="didnt-like">What people didn't like</h2>
+      <p>31 of the 461 reviews are 3 stars or lower, and 8 of those left no words. The rest come down to four things.</p>
+      <ul class="cons">
+        <li><b>The language is dense.</b> The Scroll uses its own vocabulary: keys, gates, arches, quadrants. Several people said they could not follow it at first. The buyers who stayed with it say it clicked once they did the grounding protocols, and your delivery email also links to a 15-minute guided activation.</li>
+        <li><b>"Fluff", "word salad", "numerology and word play".</b> Some people don't connect with it, and that's real. The Scroll Scan is a machine I built, and it is not for everyone. That's why the 7-day guarantee exists: if it does not name a pattern you recognize as yours, the $55 comes back.</li>
+        <li><b>"I never got my Scroll."</b> A few reviewers said theirs never arrived, and one said a refund email went unanswered. That should not happen. If yours hasn't arrived in 30 minutes, check spam, then email <a href="mailto:scrollsupport@viralgrowthmedia.ai">scrollsupport@viralgrowthmedia.ai</a> from the email you paid with.</li>
+        <li><b>Feeling pushed into it.</b> Two people said they felt pushed: one by having to put another app on their phone, one by another purchase. Payment runs through Whop; your Scroll itself arrives by email.</li>
+      </ul>
+
+      <h2 id="what-you-get">What you get for $55</h2>
+      <div class="facts">
+        <div><span class="fk">Scroll Scan</span><b>$55</b><span>one time, not a subscription</span></div>
+        <div><span class="fk">Delivery</span><b>30 min</b><span>or less, by email</span></div>
+      </div>
+      <p>One personalized Scroll with eight custom sections plus grounding protocols, from four coordinates: your full name, birth date, birth location and exact birth time. <a href="/scroll-scan">See what's inside a Scroll Scan</a>.</p>
+
+      <h2 id="more">More about the Scroll Scan and Laura</h2>
+      <ul class="links">
+        <li><a href="/scroll-scan">What's inside a Scroll Scan</a>: the eight sections, delivery, price and refunds.</li>
+        <li><a href="/blog/scroll-scan-review">Scroll Scan review: what one customer said a month in</a>, from a recorded call.</li>
+        <li><a href={WHOP} rel="noopener">Every Scroll Scan review on Whop</a>, unfiltered.</li>
+        <li><a href="https://viralgrowthmedia.io/reviews/">Viral Growth Media reviews</a>, across every offer.</li>
+        <li><a href="https://laurafiorellaegocheaga.com/">Laura Fiorella Egocheaga</a>: who I am and what I built.</li>
+      </ul>
+      <p class="note">Viral Growth Media LLC, 1908 W Busch Blvd, Suite A, Tampa, Florida 33612. Not connected to Scroll, the crypto network, or its SCR token.</p>
+    </article>
+  </main>
+  <EndCta html={endHtml} />
+  <FaqAccordion faqs={faqs} />
+  <div style="height:90px"></div>
+  <StickyCta />
+</Base>
+<style is:global>
+  .ss-hero{background:#000 radial-gradient(ellipse at 75% 30%,rgba(212,175,55,.22),transparent 60%);color:#fff}
+  .ss-inner{max-width:1100px;margin:0 auto;padding:56px 16px 22px;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end}
+  .ss-hero .box{background:rgba(0,0,0,.62);border:1px solid rgba(212,175,55,.35);padding:20px 20px 18px;max-width:760px}
+  .ss-hero h1{font:700 28px/1.16 'Cinzel',serif;margin:0;color:#fff} .ss-hero h1 em{font-style:normal;color:var(--gold2)}
+  .ss-hero .sub{font:500 20px/1.35 'Cormorant Garamond',serif;font-style:italic;color:#e8e1cf;margin:10px 0 0}
+  .answer{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:6px;padding:18px 18px 6px;margin:16px 0 26px;box-shadow:0 8px 24px rgba(0,0,0,.05)}
+  .answer .k{font:700 11px/1 'DM Sans';letter-spacing:.2em;text-transform:uppercase;color:#7a5c00;margin-bottom:10px}
+  .answer p{margin:0 0 12px}
+  article.body p{margin:0 0 18px}
+  .note{font-size:16px;color:var(--ink2)}
+  .dist{display:grid;gap:16px;background:#000;color:#f5f0e8;border:1px solid rgba(212,175,55,.4);border-radius:6px;padding:18px;margin:8px 0 12px}
+  .dist .big{display:flex;flex-direction:column}
+  .dist .big b{font:700 48px/1 'Cinzel',serif;color:var(--gold2)}
+  .dist .big span{font-size:14px;color:#b9b2a0}
+  .dist .row{display:grid;grid-template-columns:42px 1fr 40px;align-items:center;gap:10px;font-size:15px;margin:0 0 6px}
+  .dist .bar{height:10px;background:#2a2418;border-radius:5px;overflow:hidden} .dist .bar i{display:block;height:100%;background:var(--gold)}
+  .dist .num{text-align:right;color:#d0c9b8}
+  .revs{display:grid;gap:12px;margin:14px 0 10px}
+  .rev{margin:0;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:14px 16px}
+  .rev.low{border-left-color:#8d877a}
+  .rtop{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--ink2);margin-bottom:6px}
+  .stars{color:#b8972e;letter-spacing:.08em;font-size:17px} .rev.low .stars{color:#6b655a}
+  .rev blockquote{margin:0;font:500 20px/1.42 'Cormorant Garamond',serif;font-style:italic}
+  .rev blockquote p{margin:0 0 8px}
+  .rev figcaption{font-size:14px;color:var(--ink2)} .rev figcaption b{color:var(--ink)}
+  .cons,.links{padding-left:1.1em} .cons li,.links li{margin:0 0 12px}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}
+  .facts div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-direction:column}
+  .facts .fk{font:700 11px/1.2 'DM Sans';letter-spacing:.16em;text-transform:uppercase;color:#7a5c00}
+  .facts b{font:700 34px/1.1 'Cinzel',serif;margin:6px 0 2px}
+  .facts span:last-child{font-size:14px;color:var(--ink2)}
+  @media (min-width:900px){ .ss-inner{min-height:360px;padding:80px 40px 48px} .ss-hero .box{padding:34px 36px} .ss-hero h1{font-size:48px} .dist{grid-template-columns:180px 1fr;align-items:center} }
+</style>
