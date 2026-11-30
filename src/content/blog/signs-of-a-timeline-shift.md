@@ -124,7 +124,7 @@ Fighting looks like overthinking. Replaying the same decision for the third time
 
 Not fighting looks like putting your attention on what you actually are. Not what you wish you were, not what you think you should be by now.
 
-That's where something like a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) becomes useful. Fifty-five dollars. Eighteen sections decoded from your name, birth data, body, and timeline. It shows you your design. Not someone else's version of what you should want. Here is [what's inside a Scroll Scan](/scroll-scan).
+That's where something like a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) becomes useful. Fifty-five dollars. Eight sections decoded from your name, birth data, body, and timeline. It shows you your design. Not someone else's version of what you should want. Here is [what's inside a Scroll Scan](/scroll-scan).
 
 You stop guessing. You stop asking the shift for permission.
 
