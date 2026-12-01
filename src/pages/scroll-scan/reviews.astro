@@ -12,7 +12,7 @@ import EndCta from '../../components/EndCta.astro';
 import FaqAccordion from '../../components/FaqAccordion.astro';
 import StickyCta from '../../components/StickyCta.astro';
 
-const title = 'Scroll Scan Reviews: Is It Legit? 461 Whop Ratings';
+const title = 'Scroll Scan by Laura Egocheaga Reviews: Is It Legit? 461 Whop Ratings';
 const description = "Scroll Scan reviews, good and bad. Rated 4.67 out of 5 across 461 Whop reviews. Real buyer quotes, what people didn't like, $55, 7-day guarantee.";
 const pubDate = new Date('2026-11-29T00:00:00Z');
 const PAGE = 'https://intel.viralgrowthmedia.ai/scroll-scan/reviews';
@@ -46,13 +46,13 @@ const fmt = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { 
 const starStr = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
 
 const faqs = [
-  { q: 'Is the Scroll Scan legit?', a: `Yes. The Scroll Scan is a real $55 product sold by Viral Growth Media LLC (Tampa, Florida) through Whop, and it is delivered by email in 30 minutes or less. On Whop it is rated ${stats.avg} out of 5 across ${stats.count} reviews (checked ${stats.checked}). Most reviewers say it named something they recognized; 31 rated it 3 stars or lower.` },
+  { q: 'Is the Scroll Scan legit?', a: `Yes. The Scroll Scan by Laura Egocheaga is a real $55 personal report in eight sections, sold by Viral Growth Media LLC (Tampa, Florida) through Whop. It is not scrollscan.com, the Scroll blockchain explorer. It is delivered by email in 30 minutes or less. On Whop it is rated ${stats.avg} out of 5 across ${stats.count} reviews (checked ${stats.checked}). Most reviewers say it named something they recognized; 31 rated it 3 stars or lower.` },
   { q: 'What do people say about the Scroll Scan?', a: 'Most reviewers say it put words to patterns they already felt, and that it clicked once they did the grounding protocols. The critical reviews say the language is dense and hard to follow, that it felt like fluff or "word salad", or that their Scroll did not arrive.' },
   { q: 'Where can I read every Scroll Scan review?', a: 'On Whop, the platform that processes the payment: whop.com/viral-growth-media/reviews. Reviews there come from people who paid, and they include the 1-star ones.' },
   { q: 'How much does a Scroll Scan cost?', a: '$55, one time. It is not a subscription.' },
   { q: 'What if my Scroll does not land for me?', a: 'The Scroll Scan has a 7-day guarantee: if your Scroll does not name a pattern you recognize as yours, reply to your delivery email within 7 days and the $55 comes back to you. Approved refunds are issued through Whop.' },
   { q: 'I paid and my Scroll never arrived. What do I do?', a: 'Check spam and promotions first. Then email scrollsupport@viralgrowthmedia.ai from the email you paid with, or reply to your confirmation email, so the delivery can be traced.' },
-  { q: 'Is the Scroll Scan related to the Scroll crypto token?', a: 'No. The Scroll Scan has nothing to do with any cryptocurrency, token, wallet or airdrop, and it never asks for a wallet or seed phrase. Pay only through viralgrowthmedia.ai or Whop.' },
+  { q: 'Is the Scroll Scan related to the Scroll crypto token?', a: 'No. The Scroll Scan by Laura Egocheaga has nothing to do with any cryptocurrency, token, wallet or airdrop, or with scrollscan.com (the Scroll blockchain explorer), and it never asks for a wallet or seed phrase. Pay only through viralgrowthmedia.ai or Whop.' },
 ];
 
 const reviewLd = [...praise, ...mixed].map(([id, stars, date, name, paras]) => ({
@@ -70,8 +70,20 @@ const productLd = {
   '@type': 'Product',
   '@id': `${PAGE}#scroll-scan`,
   name: 'Scroll Scan',
+  alternateName: 'Scroll Scan by Laura Egocheaga',
   description: 'One personalized Scroll with eight custom sections plus grounding protocols, from four coordinates (full name, birth date, birth location, exact birth time), delivered by email in 30 minutes or less. 7-day guarantee.',
   brand: { '@type': 'Brand', name: 'Viral Growth Media' },
+  manufacturer: {
+    '@type': 'Organization',
+    name: 'Viral Growth Media LLC',
+    url: 'https://viralgrowthmedia.io/',
+    founder: {
+      '@type': 'Person',
+      name: 'Laura Egocheaga',
+      url: 'https://laurafiorellaegocheaga.com/',
+      sameAs: ['https://www.forbes.com/profile/laura-egocheaga/', 'https://www.linkedin.com/in/lauraegocheaga', 'https://www.youtube.com/@LauraEgocheaga', 'https://www.instagram.com/lauraegocheaga/'],
+    },
+  },
   url: 'https://intel.viralgrowthmedia.ai/scroll-scan',
   offers: {
     '@type': 'Offer',

@@ -8,8 +8,8 @@ import EndCta from '../components/EndCta.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
 import StickyCta from '../components/StickyCta.astro';
 
-const title = "What's Inside a Scroll Scan: What You Receive for $55";
-const description = 'A Scroll Scan is a one-time $55 purchase. You receive one personalized Scroll with eight custom sections plus grounding protocols, by email, in 30 minutes or less.';
+const title = "What's Inside a Scroll Scan by Laura Egocheaga: What You Get for $55";
+const description = 'The Scroll Scan by Laura Egocheaga is a one-time $55 purchase. You receive one personalized Scroll with eight custom sections plus grounding protocols, by email, in 30 minutes or less.';
 const pubDate = new Date('2026-11-13T00:00:00Z');
 
 const sections = [
@@ -24,6 +24,7 @@ const sections = [
 ];
 
 const faqs = [
+  { q: 'Who makes the Scroll Scan?', a: 'Laura Egocheaga, founder of Viral Growth Media in Tampa, Florida, named to the Forbes Next 1000 in 2021. The Scroll Scan is sold by Viral Growth Media LLC at viralgrowthmedia.ai and through Whop.' },
   { q: 'What do I actually receive with a Scroll Scan?', a: 'One personalized Scroll with eight custom sections plus grounding protocols, sent by email. You can read it in the email and download it as a PDF. The delivery email also links to a 15-minute guided activation.' },
   { q: 'How much does a Scroll Scan cost?', a: '$55, one time, paid through Whop. It is not a subscription.' },
   { q: 'How long does delivery take?', a: '30 minutes or less after you submit your four details on the private form you get right after checkout.' },
@@ -31,7 +32,7 @@ const faqs = [
   { q: 'Is ScrollKeeper AI included?', a: 'No. ScrollKeeper AI is a separate subscription, $88 a month at beta pricing or $888 a year, through Whop.' },
   { q: 'Can I get a refund?', a: 'The Scroll Scan has a 7-day guarantee: if your Scroll does not name a pattern you recognize as yours, reply to your delivery email within 7 days and the $55 comes back to you. Approved refunds are issued through Whop\'s Resolution Center.' },
   { q: 'Is this coaching or a personality test?', a: "Neither. It's not coaching or a strategy session, and it doesn't ask you questions about yourself. It runs on four fixed coordinates the pattern can't edit." },
-  { q: 'Is the Scroll Scan connected to Scroll Tech Labs or the Scroll crypto network?', a: 'The Scroll Scan is sold by Viral Growth Media LLC. Scroll Tech Labs is a separate company that builds AI training environments for AI labs. The Scroll Scan has nothing to do with the Scroll crypto network or its SCR token.' },
+  { q: 'Is the Scroll Scan connected to Scroll Tech Labs or the Scroll crypto network?', a: 'The Scroll Scan is sold by Viral Growth Media LLC. Scroll Tech Labs is a separate company that builds AI training environments for AI labs. The Scroll Scan has nothing to do with the Scroll crypto network, its SCR token or scrollscan.com, the Scroll blockchain explorer.' },
   { q: 'How do I contact support?', a: "Email scrollsupport@viralgrowthmedia.ai. If your Scroll hasn't arrived, reply to your confirmation email so the delivery can be traced." },
 ];
 
@@ -39,8 +40,20 @@ const productLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
   name: 'Scroll Scan',
+  alternateName: 'Scroll Scan by Laura Egocheaga',
   description: 'One personalized Scroll with eight custom sections plus grounding protocols, generated from four coordinates (full name, birth date, birth location, exact birth time) and delivered by email in 30 minutes or less.',
   brand: { '@type': 'Brand', name: 'Viral Growth Media' },
+  manufacturer: {
+    '@type': 'Organization',
+    name: 'Viral Growth Media LLC',
+    url: 'https://viralgrowthmedia.io/',
+    founder: {
+      '@type': 'Person',
+      name: 'Laura Egocheaga',
+      url: 'https://laurafiorellaegocheaga.com/',
+      sameAs: ['https://www.forbes.com/profile/laura-egocheaga/', 'https://www.linkedin.com/in/lauraegocheaga', 'https://www.youtube.com/@LauraEgocheaga', 'https://www.instagram.com/lauraegocheaga/'],
+    },
+  },
   url: 'https://intel.viralgrowthmedia.ai/scroll-scan',
   offers: {
     '@type': 'Offer',
