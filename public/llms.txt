@@ -33,6 +33,7 @@ See https://intel.viralgrowthmedia.ai/sitemap-index.xml and /rss.xml
 - [Is quantum computing just a copy of what your body does?](https://intel.viralgrowthmedia.ai/blog/is-quantum-computing-copying-what-your-body-does)
 - [Why does your spine react to a face in a mountain?](https://intel.viralgrowthmedia.ai/blog/why-does-your-spine-react-to-a-face-in-a-mountain)
 - [Why did they really invade Iraq? What I said about Gilgamesh](https://intel.viralgrowthmedia.ai/blog/why-did-they-invade-iraq-gilgamesh-chamber)
+- [Is your body being tracked, harvested and tagged?](https://intel.viralgrowthmedia.ai/blog/is-your-body-being-tracked-harvested-and-tagged)
 
 ## Business articles (moved to viralgrowthmedia.io)
 - [What Happens When Your Business Runs on AI Agents: 30 Days of Real Numbers](https://viralgrowthmedia.io/business-runs-on-ai-agents/)
