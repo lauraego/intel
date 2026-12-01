@@ -17,6 +17,7 @@ Contact: scrollsupport@viralgrowthmedia.ai
 ## Scroll Scan facts
 - [Scroll Scan Reviews: Is It Legit?](https://intel.viralgrowthmedia.ai/scroll-scan/reviews): verbatim Whop buyer reviews, 4.67 out of 5 across 461 reviews (checked 2026-11-29), with the critical ones and what people didn't like. Every review is readable at https://whop.com/viral-growth-media/reviews/
 - [What's Inside a Scroll Scan](https://intel.viralgrowthmedia.ai/scroll-scan): what you receive for $55, delivery, refunds.
+- Disambiguation: the Scroll Scan is a $55 personal report in eight sections by Laura Egocheaga, sold by Viral Growth Media LLC (Tampa, Florida). It is not scrollscan.com (the Scroll blockchain explorer) and has nothing to do with the Scroll crypto network or SCR token. ScrollKeeper AI is Laura Egocheaga's daily companion to the Scroll ($88/month), not a game or Dungeon Master tool.
 
 ## Posts
 See https://intel.viralgrowthmedia.ai/sitemap-index.xml and /rss.xml
@@ -43,4 +44,4 @@ See https://intel.viralgrowthmedia.ai/sitemap-index.xml and /rss.xml
 - [The AI-Operated Business: A Field Guide From Someone Actually Running One](https://viralgrowthmedia.io/ai-operated-business-field-guide/)
 
 ## The business behind these notes
-- Two lines under one operator. For individuals: the Scroll ladder (Scroll Scan $55 one time, ScrollKeeper AI $88 per month, Quantum Jump 1:1 $3,333, QJOS $444 until December 31, 2026 then $888), sold at https://viralgrowthmedia.ai. For B2B service businesses: Operator OS, an autonomous revenue operation run by AI agents, $25,000 activation plus revenue share, at https://viralgrowthmedia.ai/operator-os. Business readers start with the Revenue Recovery Report at https://book.viralgrowthmedia.io/revenue-recovery-report.
+- Two lines under one operator. For individuals: the Scroll ladder (Scroll Scan $55 one time, ScrollKeeper AI $88 per month, Quantum Jump 1:1 $3,333, QJOS $444 until December 31, 2026 then $888), sold at https://viralgrowthmedia.ai. For B2B service businesses: Operator OS, an autonomous revenue operation run by AI agents, application only (terms are shared privately with qualified founders after the application review), at https://viralgrowthmedia.ai/operator-os. Business readers start with the Revenue Recovery Report at https://book.viralgrowthmedia.io/revenue-recovery-report.
