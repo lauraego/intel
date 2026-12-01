@@ -1,11 +1,11 @@
-# Intel — Viral Growth Media
+# Intel by Viral Growth Media
 > Field notes on AI business infrastructure and the scroll, written by Laura
 > Egocheaga, the operator running an autonomous revenue system: agents that
 > answer inbound messages, monitor operations, recover abandoned carts, and
 > escalate work that requires judgment.
 
 Two topic clusters:
-- AI business infrastructure: how a real business runs on AI agents — DM
+- AI business infrastructure: how a real business runs on AI agents: DM
   automation, ad monitoring, revenue recovery, alerting. First-hand, from
   production systems, with real numbers.
 - The scroll: destiny, pattern, and the scroll scan.
