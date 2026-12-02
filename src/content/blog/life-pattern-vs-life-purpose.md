@@ -21,7 +21,7 @@ hook: "A pattern repeats. A purpose reveals. They feel the same."
 forWho: "For anyone who keeps asking why the same thing keeps happening."
 answer:
   - "A pattern is something you keep reliving. A purpose is something you keep moving toward. One traps you in the past. The other pulls you into what you came here to do."
-related: ["is-your-body-being-tracked-harvested-and-tagged", "what-does-it-mean-when-the-sky-turns-orange"]
+related: ["is-your-body-being-tracked-harvested-and-tagged", "what-does-it-mean-when-the-sky-turns-orange", "why-do-i-feel-stuck-in-life"]
 ---
 You keep reliving the same moment. A pattern is a closed loop. A purpose is an open direction. One keeps you circling the same ground. The other pulls you toward something you haven't reached yet. The difference isn't what you feel. It's whether the feeling moves you forward or keeps you in the same place.
 
