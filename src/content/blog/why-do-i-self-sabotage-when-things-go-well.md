@@ -18,6 +18,8 @@ faqs:
   - q: "Is the Scroll Scan therapy?"
     a: "No. It is not therapy, coaching or a diagnosis. The Scroll Scan is a clean mirror of who you were destined to be, and it shows exactly where your timeline was hijacked."
 heroImage: "/blog/why-do-i-self-sabotage-when-things-go-well/hero.webp"
+ogImage: /blog/why-do-i-self-sabotage-when-things-go-well/thumb.jpg
+ogImageAlt: "EXPANSION IS THE TRIGGER. PROGRESS, RIGHT BEFORE IT LANDS, THE OLD PULL"
 heroAlt: "A gold path of light climbing toward a glowing circle at the top of a black background."
 kicker: "Self-sabotage"
 titleEm: "Self-Sabotage"

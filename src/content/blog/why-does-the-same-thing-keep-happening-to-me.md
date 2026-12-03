@@ -18,6 +18,8 @@ faqs:
   - q: "What is the Scroll Scan?"
     a: "A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email."
 heroImage: "/blog/why-does-the-same-thing-keep-happening-to-me/hero.webp"
+ogImage: /blog/why-does-the-same-thing-keep-happening-to-me/thumb.jpg
+ogImageAlt: "WHO CHOOSES?. SAME, TRIGGER, SAME, REACTION, SAME, ENDING"
 heroAlt: "A red loop labeled predict, add a stimulus, shift the outcome, around a gold point asking who chooses."
 kicker: "Patterns"
 titleEm: "Same Thing"

@@ -36,7 +36,7 @@ const related = [...picked, ...all.filter((p) => p.id !== post.id && p.data.clus
 ---
 <Base title={d.title} description={d.description}
       article={{ pubDate: d.pubDate.toISOString(), updatedDate: d.updatedDate?.toISOString() }}
-      faqs={d.faqs} image={d.heroImage} imageAlt={d.heroAlt}>
+      faqs={d.faqs} image={d.heroImage} imageAlt={d.heroAlt} og={d.ogImage} ogAlt={d.ogImageAlt}>
   <script is:inline>document.documentElement.classList.add('dg-js')</script>
   <div class="progress"></div>
   <Hero title={d.title} titleEm={d.titleEm} kicker={d.kicker} minutes={minutes} image={d.heroImage} alt={d.heroAlt} />

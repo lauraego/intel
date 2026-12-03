@@ -16,6 +16,8 @@ const blog = defineCollection({
     // Article redesign (Laura approved 2026-11-11)
     heroImage: z.string(),            // site path, 1600x900 WebP, e.g. /blog/<slug>/hero.webp
     heroAlt: z.string(),
+    ogImage: z.string().optional(),    // visual-breakdown thumbnail (og:image, twitter:image, list cards), 1600x900 JPEG (Laura approved 2026-12-03)
+    ogImageAlt: z.string().optional(), // what the thumbnail shows
     kicker: z.string().optional(),    // hero eyebrow, e.g. "Patterns"
     titleEm: z.string().optional(),   // part of the title drawn in gold
     hook: z.string(),                 // one italic line under the byline

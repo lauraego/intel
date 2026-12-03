@@ -18,6 +18,8 @@ faqs:
   - q: "Why does the Scroll start with my name?"
     a: "Because your name locks you in first. When the name lands, everything after it lands. Your name is also one of the four coordinates no mimic can edit, along with your birth date, birth place and exact time of birth."
 heroImage: "/blog/what-does-my-name-mean-in-numerology/hero.webp"
+ogImage: /blog/what-does-my-name-mean-in-numerology/thumb.jpg
+ogImageAlt: "NOT A NUMBER. ONE DIGIT, WHAT IT CARRIES"
 heroAlt: "A single gold thread winding into a glowing flower-shaped sacred geometry pattern on a black background."
 kicker: "Name meaning"
 titleEm: "Name Number"

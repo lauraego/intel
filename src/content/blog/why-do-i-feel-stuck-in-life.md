@@ -25,6 +25,8 @@ faqs:
 - q: What is a Scroll Scan?
   a: A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email.
 heroImage: /blog/why-do-i-feel-stuck-in-life/hero.webp
+ogImage: /blog/why-do-i-feel-stuck-in-life/thumb.jpg
+ogImageAlt: "HUSTLE FEEDS THE LOOP. HUSTLE, HARDER, ONE EXACT POINT, BREAK IT HERE"
 heroAlt: Gold thread breaking free from a winding path at one precise moment
 kicker: TRUTH
 titleEm: The Answer Is Not More Hustle

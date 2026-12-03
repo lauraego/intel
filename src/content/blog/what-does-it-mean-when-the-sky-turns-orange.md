@@ -25,6 +25,8 @@ faqs:
 - q: What is a Scroll Scan?
   a: A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email.
 heroImage: /blog/what-does-it-mean-when-the-sky-turns-orange/hero.webp
+ogImage: /blog/what-does-it-mean-when-the-sky-turns-orange/thumb.jpg
+ogImageAlt: "NOT PARANOID. EARLY. SKY, TURNS ORANGE, CHEST, GOES TIGHT, READ IT, THE SIGNAL"
 heroAlt: Dark hills under a heavy orange haze with a thin gold line crossing it
 kicker: Orange sky
 titleEm: the Sky Turns Orange

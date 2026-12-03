@@ -18,6 +18,8 @@ faqs:
   - q: "What is ScrollKeeper AI?"
     a: "ScrollKeeper AI is the daily read. The Scroll reveals the pattern. ScrollKeeper navigates it with you, day by day. It is separate from the Scroll Scan."
 heroImage: "/blog/why-do-i-keep-attracting-the-same-patterns/hero.webp"
+ogImage: /blog/why-do-i-keep-attracting-the-same-patterns/thumb.jpg
+ogImageAlt: "THE PATTERN CASTS THEM. NEW, FACE, SAME, ROLE, SAME, ENDING"
 heroAlt: "A ring of identical gold circles repeating around a center on a black background, the same shape echoing again and again."
 kicker: "Patterns"
 titleEm: "Same People"

@@ -20,6 +20,8 @@ faqs:
   - q: "Who is Laura Egocheaga?"
     a: "The founder of Viral Growth Media and the creator of the Scroll Scan."
 heroImage: "/blog/scroll-scan-review/hero.webp"
+ogImage: /blog/scroll-scan-review/thumb.jpg
+ogImageAlt: "IS IT LEGIT?. 4.67, OUT OF 5, 461 WHOP REVIEWS, 16,000+ SCANS ORDERED"
 heroAlt: "A gold timeline cut at one exact point, then turning into a red loop."
 kicker: "Scroll Scan review"
 titleEm: "Scroll Scan Review"

@@ -21,6 +21,8 @@ faqs:
 - q: What does the Scroll Scan do?
   a: It's a clean mirror of who you were destined to be, and it shows where the mimics hijacked your timeline. It's $55, one time, and it runs on four coordinates you submit after checkout.
 heroImage: /blog/why-did-they-invade-iraq-gilgamesh-chamber/hero.webp
+ogImage: /blog/why-did-they-invade-iraq-gilgamesh-chamber/thumb.jpg
+ogImageAlt: "NOT FOR OIL. OIL, WEAPONS OF MASS DESTRUCTION, A RESURRECTION CHAMBER"
 heroAlt: Two sealed stone gates mirrored across dark water with a copper light between them
 kicker: The Gate
 titleEm: What I said about Gilgamesh

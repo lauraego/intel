@@ -16,6 +16,8 @@ faqs:
   - q: "What is the difference between a timeline shift and a bad phase?"
     a: "A bad phase repeats the same pain. A timeline shift changes the rules of what you attract."
 heroImage: "/blog/signs-of-a-timeline-shift/hero.webp"
+ogImage: /blog/signs-of-a-timeline-shift/thumb.jpg
+ogImageAlt: "3 SIGNS IT STARTED. OLD TRIGGERS GO QUIET, THE CHASE STOPS PULLING, OLD LOOPS LOSE GRIP"
 heroAlt: "A gold point inside a dashed red ring on a dark field, labeled recognition."
 kicker: "Recognition"
 hook: "The shift doesn't announce itself. It hums."

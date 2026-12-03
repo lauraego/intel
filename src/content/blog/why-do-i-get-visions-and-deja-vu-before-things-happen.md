@@ -24,6 +24,8 @@ faqs:
 - q: What is the Scroll Scan?
   a: It's a clean mirror of who you were destined to be, and it shows where the mimics hijacked your timeline. It's $55, one time, and it runs on four coordinates you submit after checkout. It's not a course, not a coaching call, not a subscription.
 heroImage: /blog/why-do-i-get-visions-and-deja-vu-before-things-happen/hero.webp
+ogImage: /blog/why-do-i-get-visions-and-deja-vu-before-things-happen/thumb.jpg
+ogImageAlt: "YOUR SOUL FINISHED FIRST. DONE, COMPLETED YOU, SIGNAL, THE VISION, YOU, CATCHING UP"
 heroAlt: A thread of light looping back through dark rings toward a bright center
 kicker: Return Signal
 titleEm: Visions and Déjà Vu

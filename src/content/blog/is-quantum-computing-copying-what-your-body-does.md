@@ -22,6 +22,8 @@ faqs:
 - q: What are scroll codes?
   a: They're what I say you carry in your spine. Your body recognizes them before your mind has language for them. The nervous system just has to catch up to that memory.
 heroImage: /blog/is-quantum-computing-copying-what-your-body-does/hero.webp
+ogImage: /blog/is-quantum-computing-copying-what-your-body-does/thumb.jpg
+ogImageAlt: "THEY BUILT A COPY. THE MACHINE, THE ORIGINAL: YOU"
 heroAlt: A warm glowing thread rising along a dark column beside cold frozen grids
 kicker: Quantum Truth
 titleEm: copy of what your body does

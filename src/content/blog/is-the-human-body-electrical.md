@@ -22,6 +22,8 @@ faqs:
   - q: "What is a Scroll Scan?"
     a: "A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email."
 heroImage: "/blog/is-the-human-body-electrical/hero.webp"
+ogImage: /blog/is-the-human-body-electrical/thumb.jpg
+ogImageAlt: "YOU RUN ON VOLTAGE. −70 mV, RESTING NERVE CELL"
 heroAlt: "Gold line diagram of a body with brain, heart and gut connected as one electrical system."
 kicker: "The body"
 titleEm: "Electrical"

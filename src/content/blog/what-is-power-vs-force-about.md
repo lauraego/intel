@@ -24,6 +24,8 @@ faqs:
   - q: "What is a Scroll Scan?"
     a: "A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email."
 heroImage: "/blog/what-is-power-vs-force-about/hero.webp"
+ogImage: /blog/what-is-power-vs-force-about/thumb.jpg
+ogImageAlt: "WHICH SIDE ARE YOU?. POWER, FORCE, 200: COURAGE"
 heroAlt: "Hawkins' map of consciousness drawn as bars on a dark field, grey under a gold line at 200, gold above it."
 kicker: "Power vs. Force"
 titleEm: "the 200 Line"

@@ -24,6 +24,8 @@ faqs:
   - q: "What is a Scroll Scan?"
     a: "A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email."
 heroImage: "/blog/what-happens-at-the-end-of-a-debt-cycle/hero.webp"
+ogImage: /blog/what-happens-at-the-end-of-a-debt-cycle/thumb.jpg
+ogImageAlt: "ALL FOUR AT ONCE. CHINA, EUROPE, JAPAN, U.S., THE PEAK"
 heroAlt: "Gold and red bar diagram: past powers fell one at a time, four powers now at the peak together."
 kicker: "Debt cycle"
 titleEm: "Stage 5"

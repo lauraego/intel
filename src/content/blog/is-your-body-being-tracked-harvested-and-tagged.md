@@ -22,6 +22,8 @@ faqs:
 - q: Is ScrollKeeper the same as the Scan?
   a: No. The Scroll reveals, ScrollKeeper navigates. ScrollKeeper AI is the daily navigation, and it's separate from the Scan.
 heroImage: /blog/is-your-body-being-tracked-harvested-and-tagged/hero.webp
+ogImage: /blog/is-your-body-being-tracked-harvested-and-tagged/thumb.jpg
+ogImageAlt: "YOU ARE A PROTOCOL. MOVE, YOUR BODY, SIGNAL, BIOELECTRIC, CLOUD, THEIRS"
 heroAlt: A bright thread of light slipping out of a dark woven grid
 kicker: Body Signal
 titleEm: tracked, harvested and tagged

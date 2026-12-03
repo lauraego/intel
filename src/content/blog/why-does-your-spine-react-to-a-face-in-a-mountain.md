@@ -21,6 +21,8 @@ faqs:
 - q: Is the Scroll Scan a course or a coaching call?
   a: No. It is not a course, not a coaching call and not a subscription. ScrollKeeper AI is the separate daily navigation.
 heroImage: /blog/why-does-your-spine-react-to-a-face-in-a-mountain/hero.webp
+ogImage: /blog/why-does-your-spine-react-to-a-face-in-a-mountain/thumb.jpg
+ogImageAlt: "YOUR BODY KNEW FIRST. THE FACE, SPINE: FIRST, MIND: LATER"
 heroAlt: Symmetrical mountain ridges seen from above, lit like buried glyphs under snow
 kicker: The Mountain
 titleEm: your spine react

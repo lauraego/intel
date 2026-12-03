@@ -24,6 +24,8 @@ faqs:
 - q: What is a Scroll Scan?
   a: A $55 one-time personal report from Viral Growth Media that names the exact point your timeline was taken and the pattern you have been living since, in eight sections, delivered by email.
 heroImage: /blog/why-do-i-look-younger-than-my-age/hero.webp
+ogImage: /blog/why-do-i-look-younger-than-my-age/thumb.jpg
+ogImageAlt: "YOU BREAK THE CLOCK. THEIR CLOCK, YOUR CODE"
 heroAlt: A golden spiral rising from darkness, radiating faint rings outward
 kicker: The Pattern
 titleEm: Why Do I Look Younger Than My Age?

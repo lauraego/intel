@@ -15,6 +15,8 @@ faqs:
   - q: "Why do patterns feel like they are meant to be?"
     a: "Because your system recognizes the role from before. That recognition feels like destiny but it's just memory."
 heroImage: "/blog/life-pattern-vs-life-purpose/hero.webp"
+ogImage: /blog/life-pattern-vs-life-purpose/thumb.jpg
+ogImageAlt: "THEY FEEL THE SAME. PATTERN: REPEATS, PURPOSE: REVEALS"
 heroAlt: "A gold point inside a dashed red ring on a dark field, labeled direction."
 kicker: "Direction"
 hook: "A pattern repeats. A purpose reveals. They feel the same."

@@ -3,14 +3,14 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate - a.data.pubDate);
 ---
-<Base title="Intel — Viral Growth Media" description="Field notes on the Scroll: the patterns you keep living, where they started, and how to see them clearly." image={posts[0]?.data.heroImage} imageAlt={posts[0]?.data.heroAlt}>
+<Base title="Intel — Viral Growth Media" description="Field notes on the Scroll: the patterns you keep living, where they started, and how to see them clearly." image={posts[0]?.data.ogImage ?? posts[0]?.data.heroImage} imageAlt={posts[0]?.data.ogImageAlt ?? posts[0]?.data.heroAlt}>
   <main class="wrap home">
     <p class="eyebrow">Intel by Viral Growth Media</p>
     <h1>Field notes on the Scroll</h1>
     <div class="cards">
       {posts.map((p) => (
         <a class="card" href={`/blog/${p.id}`}>
-          <img src={p.data.heroImage} alt="" width="1600" height="900" loading="lazy" decoding="async" />
+          <img src={p.data.ogImage ?? p.data.heroImage} alt="" width="1600" height="900" loading="lazy" decoding="async" />
           <div class="c"><div class="t">{p.data.title}</div><div class="d">{p.data.hook}</div></div>
         </a>
       ))}
