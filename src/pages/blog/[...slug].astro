@@ -8,6 +8,8 @@ import EndCta from '../../components/EndCta.astro';
 import FaqAccordion from '../../components/FaqAccordion.astro';
 import Related from '../../components/Related.astro';
 import StickyCta from '../../components/StickyCta.astro';
+import VideoEmbed from '../../components/VideoEmbed.astro';
+import { resolveVideo, videoLd } from '../../lib/video';
 import { getCollection } from 'astro:content';
 import '../../styles/diagrams.css';
 
@@ -33,16 +35,21 @@ const minutes = Math.max(1, Math.round(words / 230));
 const picked = (d.related ?? []).map((s) => all.find((p) => p.id === s)).filter(Boolean);
 const related = [...picked, ...all.filter((p) => p.id !== post.id && p.data.cluster === d.cluster && !picked.includes(p))
   .sort((a, b) => b.data.pubDate - a.data.pubDate)].slice(0, 3);
+// Her YouTube video (2026-12-04): embed after the short-answer card, VideoObject in the head.
+const video = resolveVideo(d.video);
+const pageUrl = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site).href.replace(/\/$/, '');
+const vLd = video ? videoLd(video, pageUrl) : null;
 ---
 <Base title={d.title} description={d.description}
       article={{ pubDate: d.pubDate.toISOString(), updatedDate: d.updatedDate?.toISOString() }}
-      faqs={d.faqs} image={d.heroImage} imageAlt={d.heroAlt} og={d.ogImage} ogAlt={d.ogImageAlt}>
+      faqs={d.faqs} image={d.heroImage} imageAlt={d.heroAlt} og={d.ogImage} ogAlt={d.ogImageAlt} extraLd={vLd ? [vLd] : []}>
   <script is:inline>document.documentElement.classList.add('dg-js')</script>
   <div class="progress"></div>
   <Hero title={d.title} titleEm={d.titleEm} kicker={d.kicker} minutes={minutes} image={d.heroImage} alt={d.heroAlt} />
   <main class="wrap">
     <Byline date={d.pubDate} minutes={minutes} />
     <AnswerCard hook={d.hook} forWho={d.forWho} answer={d.answer} />
+    {video && <VideoEmbed video={video} />}
     <article class="body">
       <Fragment set:html={bodyA} />
       {bodyB && <MidCta />}

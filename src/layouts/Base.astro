@@ -1,5 +1,5 @@
 ---
-const { title, description, article, faqs, image, imageAlt, og, ogAlt } = Astro.props;
+const { title, description, article, faqs, image, imageAlt, og, ogAlt, extraLd = [] } = Astro.props;
 const canonicalPath = Astro.url.pathname.replace(/\.html$/, '');
 const canonical = new URL(canonicalPath, Astro.site).href.replace(/\/$/, '') || Astro.site;
 // og = the article's thumbnail when it has one (2026-12-03); `image` stays the preloaded on-page hero
@@ -72,6 +72,7 @@ const faqLd = faqs?.length ? {
   <script type="application/ld+json" set:html={JSON.stringify(org)} />
   {articleLd && <script type="application/ld+json" set:html={JSON.stringify(articleLd)} />}
   {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+  {extraLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   <style is:global>
     :root{--bg:#000;--paper:#f6f1e7;--ink:#1b1712;--ink2:#4a4237;--gold:#d4af37;--gold2:#f0d060;--goldm:#b8972e;--line:rgba(27,23,18,.12)}
     *{box-sizing:border-box} html{-webkit-text-size-adjust:100%}

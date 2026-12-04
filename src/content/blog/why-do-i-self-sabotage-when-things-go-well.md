@@ -28,6 +28,9 @@ forWho: "The launch finally gets traction and you stop posting. The relationship
 answer:
   - "You self-sabotage right when things start going well because expansion is the trigger. The closer you get to the life that is actually yours, the harder the old line pulls you back."
   - "It fires at the same point every time: right before the money lands, the yes is spoken, the relationship gets real."
+video:
+  id: tzbYUrbUSKs
+  lead: "I broke down the 3 survival patterns on a whiteboard. Watch it here."
 ---
 
 That is not a flaw in who you are. It is the hijack on your timeline, doing what it was built to do.

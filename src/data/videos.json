@@ -1,0 +1,22 @@
+{
+  "_note": "Laura's YouTube videos that intel articles embed (Laura approved 2026-12-04: video and articles reinforce each other). An article opts in with frontmatter `video: {id: <id>, lead: <one line>}`; any field set in frontmatter overrides this registry. Rendered by src/components/VideoEmbed.astro (embed after the short-answer card) and Base.astro (VideoObject JSON-LD with chapter Clips).",
+  "tzbYUrbUSKs": {
+    "title": "Why Your Life Keeps Repeating the Same Pattern (The 3 Survival Patterns)",
+    "description": "Why does the same problem keep showing up in different people, jobs, relationships and money cycles? In this whiteboard breakdown from her live, Laura Egocheaga maps the 3 survival patterns that keep you looping: Delay, Repetition and Collapse, and what each one means for your money, your relationships and your business.",
+    "uploadDate": "2026-12-04T16:00:02+00:00",
+    "duration": "PT9M43S",
+    "thumbnailUrl": "https://i.ytimg.com/vi/tzbYUrbUSKs/maxresdefault.jpg",
+    "lead": "I broke down the 3 survival patterns on a whiteboard. Watch it here.",
+    "chapters": [
+      { "t": 0, "name": "The same problem in different places" },
+      { "t": 72, "name": "Your life is mirroring, not failing" },
+      { "t": 151, "name": "The 3 survival patterns" },
+      { "t": 157, "name": "Pattern 1: Delay" },
+      { "t": 251, "name": "Pattern 2: Repetition" },
+      { "t": 304, "name": "Pattern 3: Collapse" },
+      { "t": 387, "name": "If you said Delay, Repetition or Collapse" },
+      { "t": 453, "name": "Money, relationships, business" },
+      { "t": 537, "name": "The pattern is not your identity, it's a program" }
+    ]
+  }
+}

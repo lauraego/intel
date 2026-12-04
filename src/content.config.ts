@@ -23,6 +23,18 @@ const blog = defineCollection({
     hook: z.string(),                 // one italic line under the byline
     forWho: z.string(),               // "who this is for" line
     answer: z.array(z.string()).min(1), // "The short answer" card paragraphs
+    // Laura's YouTube video (2026-12-04): embed after the short-answer card + VideoObject JSON-LD.
+    // Only `id` is needed when the video is in src/data/videos.json; any field here overrides the registry.
+    video: z.object({
+      id: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+      lead: z.string().optional(),          // one line in her voice above the player
+      title: z.string().optional(),
+      description: z.string().optional(),
+      uploadDate: z.string().optional(),    // ISO 8601
+      duration: z.string().optional(),      // ISO 8601, e.g. PT9M43S
+      thumbnailUrl: z.string().optional(),
+      chapters: z.array(z.object({ t: z.number().int().min(0), name: z.string() })).optional(),
+    }).optional(),
   }),
 });
 

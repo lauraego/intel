@@ -1,0 +1,19 @@
+---
+// Laura's YouTube video inside an intel article (2026-12-04): one lead-in line + a responsive, lazy-loaded
+// youtube-nocookie embed. Placed after the short-answer card; never inside her approved body text.
+const { video } = Astro.props;
+const src = `https://www.youtube-nocookie.com/embed/${video.id}?rel=0`;
+---
+<section class="vid" aria-label="Video">
+  {video.lead && <p class="vid-lead">{video.lead}</p>}
+  <div class="vid-frame">
+    <iframe src={src} title={video.title} loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+</section>
+<style>
+  .vid{margin:0 0 30px}
+  .vid-lead{font:500 21px/1.4 'Cormorant Garamond',serif;font-style:italic;margin:0 0 12px;color:var(--ink)}
+  .vid-frame{position:relative;aspect-ratio:16/9;width:100%;background:#000;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+  .vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>

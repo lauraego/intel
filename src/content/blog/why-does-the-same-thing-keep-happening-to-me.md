@@ -27,6 +27,9 @@ hook: "You cannot break a loop you cannot see."
 forWho: "For people who keep living the same situation with different people, and anyone watching how platforms shape choices."
 answer:
   - "In my experience, the same thing keeps happening because the same pattern keeps making the choice before you do. A pattern is predictable: the same trigger, the same reaction, the same ending. Anything that can predict it, including your own habits, can keep steering you into it. Seeing the exact pattern, and the point it started, is what lets you choose the break."
+video:
+  id: tzbYUrbUSKs
+  lead: "I broke down the 3 survival patterns on a whiteboard. Watch it here."
 ---
 
 
