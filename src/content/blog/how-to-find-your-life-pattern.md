@@ -21,6 +21,7 @@ hook: "You don't have a broken pattern. You have a signal."
 forWho: "For anyone who keeps running into the same wall and wants to see the blueprint instead of blaming themselves."
 answer:
   - "A repeating life pattern is a signal from your Scroll, not a diagnosis. Write down what actually happens, not what you feel about it. The pattern repeats until you see it without fixing it."
+related: ["why-do-i-feel-trapped"]
 ---
 You have the same argument with a different person and call it a new problem.
 
