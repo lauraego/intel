@@ -98,5 +98,26 @@ const faqLd = faqs?.length ? {
   <header class="site"><a class="logo" href="/">Intel<small>by Viral Growth Media</small></a><a class="mini" href="https://viralgrowthmedia.ai/">Scroll Scan</a></header>
   <slot />
   <footer class="site">© Viral Growth Media. Written and operated by Laura Egocheaga.</footer>
+  <script is:inline>
+    (function(){
+      var slug = (location.pathname.replace(/\/+$/,'').split('/').pop() || 'home').replace(/\.html$/,'');
+      document.querySelectorAll('a[href*="viralgrowthmedia.ai"]').forEach(function(a){
+        try {
+          var u = new URL(a.href);
+          if (!u.searchParams.has('utm_source')) {
+            u.searchParams.set('utm_source', 'intel');
+            u.searchParams.set('utm_medium', 'seo');
+            u.searchParams.set('utm_campaign', slug);
+            a.href = u.toString();
+          }
+          a.addEventListener('click', function(){
+            if (typeof gtag === 'function') {
+              gtag('event', 'cta_click', { destination: u.pathname, article_slug: slug });
+            }
+          });
+        } catch (e) {}
+      });
+    })();
+  </script>
 </body>
 </html>
