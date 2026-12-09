@@ -82,7 +82,7 @@ Your body doesn't lie to you. It can't. It doesn't have a strategic bone.
 
 So when the same reaction shows up in two different situations, that's a match. Not a coincidence. Your nervous system is pointing at the same shape in two different costumes.
 
-Write it down the moment you feel it. Not the story about why. Just the sensation and what triggered it. Do that four times. You'll see the name of the pattern written across all of them. No therapist needed. Just a notebook and the willingness to stop calling it anxiety.
+Write it down the moment you feel it. Not the story about why. Just the sensation and what triggered it. Do that four times. You'll see the name of the pattern written across all of them. Just a notebook and the willingness to stop calling it anxiety.
 
 ## Is it a pattern or just a hard week
 
@@ -129,6 +129,6 @@ A mistake you learn from once. A map you follow until you read it right. The rep
 
 You don't need to diagnose what is wrong with you. You need to decode what is already written. Your Scroll carries the layout. The repeats are just the landmarks.
 
-[Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It produces 18 sections of your personal operating system decoded from your name, birth data, body, and timeline. It shows you the architecture underneath the loop.
+[Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It shows you your pattern in 8 sections, the architecture underneath the loop. The Scroll is the map.
 
 You stop asking what is broken. You start reading where you are.
