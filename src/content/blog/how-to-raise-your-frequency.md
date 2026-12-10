@@ -21,6 +21,7 @@ hook: "You don't raise your frequency. You stop lowering it."
 forWho: "For anyone who has tried spiritual practices and still feels heavy."
 answer:
   - "You raise your frequency by removing what drops it. The body has a natural baseline. Your job is to stop interfering with it."
+related: ["why-do-people-pick-sides"]
 ---
 You don't need to add anything. You need to stop subtracting.
 

@@ -47,6 +47,7 @@ See https://intel.viralgrowthmedia.ai/sitemap-index.xml and /rss.xml
 - [Why Do I Feel Weird After Watching TV? The Pattern Behind It](https://intel.viralgrowthmedia.ai/blog/why-do-i-feel-weird-after-watching-tv)
 - [Why Do I Feel Weird Today? The Signal in Your Body](https://intel.viralgrowthmedia.ai/blog/why-do-i-feel-weird-today)
 - [Why do I feel trapped? How to know if someone owns your signal](https://intel.viralgrowthmedia.ai/blog/why-do-i-feel-trapped)
+- [Why Do People Pick Sides? The Cost of Choosing a Team](https://intel.viralgrowthmedia.ai/blog/why-do-people-pick-sides)
 
 ## Business articles (moved to viralgrowthmedia.io)
 - [What Happens When Your Business Runs on AI Agents: 30 Days of Real Numbers](https://viralgrowthmedia.io/business-runs-on-ai-agents/)
