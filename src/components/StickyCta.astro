@@ -1,7 +1,23 @@
 ---
 // Mobile only: appears after 30% scroll, hides while the end CTA section is on screen.
+// Smart routing to /scroll or /scrollkeeperai. Zero mechanism leak.
+interface Props { mode?: 'scroll' | 'scrollkeeper'; }
+const { mode = 'scroll' } = Astro.props;
+const isSk = mode === 'scrollkeeper';
 ---
-<div class="sticky-cta" role="complementary" aria-label="Scroll Scan"><div class="t"><b>The Scroll Scan</b><span>Four coordinates. No quiz.</span></div><a class="btn gold" href="https://viralgrowthmedia.ai/">Decode your Scroll</a></div>
+<div class="sticky-cta" role="complementary" aria-label={isSk ? 'ScrollKeeper AI Beta' : 'Scroll Scan'}>
+  {isSk ? (
+    <>
+      <div class="t"><b>ScrollKeeper AI Beta</b><span>Capped at 1,111 &middot; Personal approval</span></div>
+      <a class="btn gold" href="https://viralgrowthmedia.ai/scrollkeeperai">Request Beta</a>
+    </>
+  ) : (
+    <>
+      <div class="t"><b>The Scroll Scan</b><span>8-section blueprint &middot; $55 one time</span></div>
+      <a class="btn gold" href="https://viralgrowthmedia.ai/scroll">Get Your Scroll</a>
+    </>
+  )}
+</div>
 <script is:inline>
 (function(){
   var bar=document.querySelector('.sticky-cta'); var end=document.querySelector('#end-cta'); var pr=document.querySelector('.progress');

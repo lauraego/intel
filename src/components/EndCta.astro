@@ -1,20 +1,65 @@
 ---
-// End section: the article's own closing section, then price, button, proof and author box.
-const { html } = Astro.props;
+// End CTA section: always renders at the bottom of every post, routes smartly to /scroll or /scrollkeeperai,
+// and includes a free cold-traffic lead capture bridge wired to Laura's live GHL opt-ins.
+interface Props { html?: string; mode?: 'scroll' | 'scrollkeeper'; }
+const { html = '', mode = 'scroll' } = Astro.props;
+const isSk = mode === 'scrollkeeper';
 ---
 <section id="end-cta"><div class="wrap">
-  <p class="eyebrow">Start here</p>
-  <Fragment set:html={html} />
-  <div class="price"><b>$55</b><span>one time</span></div>
-  <a class="btn gold" href="https://viralgrowthmedia.ai/">Decode your Scroll <span aria-hidden="true">&rarr;</span></a>
-  <div class="trust">
-    <div><b>7-day guarantee</b>If it does not name a pattern you recognize as yours, the $55 comes back.</div>
-    <div><b>Delivery</b>Inbox in 30 minutes or less.</div>
-    <div><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Verified Whop reviews.</div>
+  <p class="eyebrow">{isSk ? 'Beta Access' : 'Start here'}</p>
+  {html ? (
+    <Fragment set:html={html} />
+  ) : isSk ? (
+    <>
+      <h2>Navigate your Scroll daily with unrestricted AI</h2>
+      <p>ScrollKeeper AI Beta is capped at 1,111 Scrollkeepers and includes the full recordings of the live Scroll Activation workshop. Laura approves every member personally, and your card is charged only when approved.</p>
+    </>
+  ) : (
+    <>
+      <h2>See the exact pattern behind the loop</h2>
+      <p>Your Scroll Scan is an eight-section personal blueprint built by our unique mechanism and delivered straight to your inbox in 30 minutes or less.</p>
+    </>
+  )}
+
+  {isSk ? (
+    <>
+      <div class="price"><b>$88/mo</b><span>or $888/yr &middot; capped at 1,111</span></div>
+      <a class="btn gold" href="https://viralgrowthmedia.ai/scrollkeeperai">Request ScrollKeeper AI Beta <span aria-hidden="true">&rarr;</span></a>
+      <div class="trust">
+        <div><b>Personal approval</b>Laura reviews every request personally. Your card is charged only when approved.</div>
+        <div><b>Prerequisite</b>Start with your <a href="https://viralgrowthmedia.ai/scroll">Scroll Scan ($55)</a> and 7-day grounding first.</div>
+        <div><b>Included</b>Full recordings of the live Scroll Activation workshop.</div>
+      </div>
+    </>
+  ) : (
+    <>
+      <div class="price"><b>$55</b><span>one time</span></div>
+      <a class="btn gold" href="https://viralgrowthmedia.ai/scroll">Get Your Scroll Scan <span aria-hidden="true">&rarr;</span></a>
+      <div class="trust">
+        <div><b>7-day guarantee</b>If it does not name a pattern you recognize as yours, the $55 comes back.</div>
+        <div><b>Delivery</b>Inbox in 30 minutes or less.</div>
+        <div><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>4.67 across 461 verified Whop reviews.</div>
+      </div>
+    </>
+  )}
+
+  <div class="free-bridge">
+    <p class="free-k">Not ready to buy today? Start free:</p>
+    <div class="free-grid">
+      <a class="free-card" href="https://viralgrowthmedia.ai/qjos-training">
+        <b>Free On-Demand Training (Builders &amp; Founders)</b>
+        <span>The 5-decision order that turns your skills into one 90-day cashflow plan.</span>
+      </a>
+      <a class="free-card" href="https://viralgrowthmedia.ai/guide">
+        <b>Free 32-Page Operator OS Guide (Established Firms)</b>
+        <span>Fix the handoffs pulling you back into every inbox with verified AI engines.</span>
+      </a>
+    </div>
   </div>
-  <p class="quote">&ldquo;My hands were literally shaking. It was that specific.&rdquo;<cite>Alyssa M. · Scroll Scan customer</cite></p>
+
+  <p class="quote">&ldquo;My hands were literally shaking. It was that specific.&rdquo;<cite>Alyssa M. &middot; Scroll Scan customer</cite></p>
   <p class="quote-fine">Individual experience. Results vary.</p>
-  <div class="author"><div class="avatar" role="img" aria-label="Laura Egocheaga"></div><p><b>Laura Egocheaga</b><br>Founder of Viral Growth Media. She reads every Scroll pattern this site writes about.</p></div>
+  <div class="author"><div class="avatar" role="img" aria-label="Laura Egocheaga"></div><p><b>Laura Egocheaga</b><br>Founder of Viral Growth Media and Scroll Tech Labs. Forbes Next 1000 (2021).</p></div>
 </div></section>
 <style is:global>
   #end-cta{background:#000;color:#f5f0e8;margin-top:48px;padding:44px 0 40px}
@@ -29,12 +74,19 @@ const { html } = Astro.props;
   #end-cta .trust{display:grid;gap:10px;margin:22px 0 0}
   #end-cta .trust div{border:1px solid rgba(212,175,55,.3);border-radius:6px;padding:12px 14px;font-size:15px;line-height:1.45;color:#e8e1cf}
   #end-cta .trust b{color:var(--gold2);display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px}
-  #end-cta .quote{font:500 22px/1.35 'Cormorant Garamond',serif;font-style:italic;color:#fff;margin:22px 0 0;padding-left:14px;border-left:2px solid var(--gold)}
+  #end-cta .free-bridge{margin:28px 0 0;padding:18px;border:1px dashed rgba(212,175,55,.45);border-radius:8px;background:rgba(212,175,55,.04)}
+  #end-cta .free-k{font:700 12px/1.2 'DM Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin:0 0 12px!important}
+  #end-cta .free-grid{display:grid;gap:10px}
+  #end-cta .free-card{display:block;text-decoration:none;border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:12px 14px;background:#0d0b07;transition:border-color .18s}
+  #end-cta .free-card:hover{border-color:var(--gold2)}
+  #end-cta .free-card b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
+  #end-cta .free-card span{display:block;color:#b9b2a0;font-size:13px;line-height:1.4}
+  #end-cta .quote{font:500 22px/1.35 'Cormorant Garamond',serif;font-style:italic;color:#fff;margin:24px 0 0;padding-left:14px;border-left:2px solid var(--gold)}
   #end-cta p.quote-fine{font-size:12px;color:#8d877a;margin:6px 0 0;padding-left:16px}
   #end-cta .quote cite{display:block;font:500 13px/1.4 'DM Sans';font-style:normal;color:#b9b2a0;margin-top:6px}
   #end-cta .author{display:flex;gap:14px;align-items:center;margin-top:26px;padding-top:20px;border-top:1px solid rgba(212,175,55,.25)}
-  #end-cta .author .avatar{width:64px;height:64px}
-  #end-cta .author p{margin:0;font-size:15px;line-height:1.45}
+  #end-cta .avatar{width:54px;height:54px;border-radius:50%;flex:none;background:url('/laura.jpg') center/cover no-repeat #222;border:1px solid var(--gold)}
+  #end-cta .author p{margin:0;font-size:14px;line-height:1.45;color:#d0c9b8}
   #end-cta .author b{color:#fff}
-  @media (min-width:900px){ #end-cta .btn{display:inline-flex;min-width:340px} #end-cta .trust{grid-template-columns:1fr 1fr 1fr} }
+  @media (min-width:720px){ #end-cta .trust{grid-template-columns:repeat(3,1fr)} #end-cta .free-grid{grid-template-columns:repeat(2,1fr)} }
 </style>

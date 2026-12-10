@@ -39,6 +39,8 @@ const related = [...picked, ...all.filter((p) => p.id !== post.id && p.data.clus
 const video = resolveVideo(d.video);
 const pageUrl = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site).href.replace(/\/$/, '');
 const vLd = video ? videoLd(video, pageUrl) : null;
+const slugStr = post.id.replace(/\.md$/, '').toLowerCase();
+const ctaMode: 'scroll' | 'scrollkeeper' = slugStr.includes('scrollkeeper') ? 'scrollkeeper' : 'scroll';
 ---
 <Base title={d.title} description={d.description}
       article={{ pubDate: d.pubDate.toISOString(), updatedDate: d.updatedDate?.toISOString() }}
@@ -52,14 +54,14 @@ const vLd = video ? videoLd(video, pageUrl) : null;
     {video && <VideoEmbed video={video} />}
     <article class="body">
       <Fragment set:html={bodyA} />
-      {bodyB && <MidCta />}
+      {bodyB && <MidCta mode={ctaMode} />}
       <Fragment set:html={bodyB} />
     </article>
   </main>
-  {endHtml && <EndCta html={endHtml} />}
+  <EndCta html={endHtml} mode={ctaMode} />
   <FaqAccordion faqs={d.faqs} />
   <Related posts={related} />
-  <StickyCta />
+  <StickyCta mode={ctaMode} />
   <script is:inline>
   /* Animated diagrams: add .in the first time a .dg scrolls into view (starts its CSS intro),
      toggle .on so looping layers pause off-screen. Counters (.cnt) hold their final value in
