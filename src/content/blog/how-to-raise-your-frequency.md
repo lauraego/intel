@@ -7,11 +7,11 @@ tags: ["how to raise your frequency", "how to raise your vibration"]
 cta: scroll
 faqs:
   - q: "How long does it take to raise your frequency"
-    a: "It depends on what you remove first. Most people feel a difference within a few days of stopping the main drain."
+    a: "It depends on what you remove first. Start with the main drain and watch what your body does."
   - q: "Can you raise your frequency too fast"
     a: "Your body adjusts at its own pace. Forcing it faster usually creates resistance that drops you back down."
   - q: "What foods raise your frequency"
-    a: "Foods that are alive and unprocessed tend to support a higher baseline. The body knows which ones work for you."
+    a: "Your body knows which ones work for you. Notice how you feel after you eat, and believe it."
   - q: "Does music affect your frequency"
     a: "Sound enters your body through vibration. If a song makes your chest tight, your system is telling you something."
 heroImage: "/blog/how-to-raise-your-frequency/hero.webp"
@@ -31,9 +31,9 @@ Each one drops your signal. Enough drops and your baseline resets lower. You thi
 
 ## What does it actually mean to raise your frequency
 
-You can check it yourself. Frequency isn't a belief. It's a measurable body state.
+You can check it yourself. Frequency isn't a belief. You feel it in your body.
 
-When your nervous system is calm, your heart rate shifts into a coherent rhythm. Your breathing deepens. Your muscles stop holding tension you forgot you had. That's a high frequency. Not a color in the air. Not a vibration you feel with your hands. A body that isn't bracing for impact.
+When nothing is pulling on you, your breathing deepens. Your muscles stop holding tension you forgot you had. That's a high frequency. Not a color in the air. Not a vibration you feel with your hands. A body that isn't bracing for impact.
 
 It drops and you feel it before you name it. Your shoulders go up. Your jaw tightens. You check your phone for no reason. You eat something you didn't want. That isn't a mood. That's your system telling you it's running in a different register.
 
@@ -132,6 +132,6 @@ That's your baseline. Not a list of steps. One signal. One reset. Done.
 
 When you know your baseline, you can stop guessing what your system needs. You can stop buying another practice to fix something you never mapped.
 
-A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) does that mapping for you. It is $55 one time. It decodes your personal operating system from your name, birth data, body, and timeline into 18 sections. You walk away knowing what your system actually runs on.
+A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) does that mapping for you. It is $55 one time, in 8 sections. The Scroll is the map. You walk away knowing what your system actually runs on.
 
 Not another routine. The one routine that fits.
