@@ -21,6 +21,7 @@ hook: "You feel heavy. That weight isn't yours."
 forWho: "For anyone who absorbs other people's energy and needs a way to let it go."
 answer:
   - "You cleanse your energy field by observing what you're carrying and deciding to release it. The heaviness is borrowed. You don't have to keep it."
+related: ["why-do-i-keep-repeating-the-same-mistakes"]
 ---
 You have been carrying something that isn't yours.
 

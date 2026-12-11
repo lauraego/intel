@@ -52,6 +52,7 @@ See https://intel.viralgrowthmedia.ai/sitemap-index.xml and /rss.xml
 - [ScrollKeeper AI Beta: Pricing, Cap, and How Approval Works](https://intel.viralgrowthmedia.ai/blog/scrollkeeper-ai-beta-pricing-how-it-works)
 - [How to Turn Nerves Into Excitement](https://intel.viralgrowthmedia.ai/blog/how-to-turn-nerves-into-excitement)
 - [What Is the New Earth Frequency? The 8 Laws of the New Earth](https://intel.viralgrowthmedia.ai/blog/what-is-the-new-earth-frequency)
+- [Why Do I Keep Repeating the Same Mistakes? The Loop Explained](https://intel.viralgrowthmedia.ai/blog/why-do-i-keep-repeating-the-same-mistakes)
 
 ## Business articles (moved to viralgrowthmedia.io)
 - [Operator OS: How Verified AI Handoffs Run a B2B Firm](https://viralgrowthmedia.io/operator-os-verified-ai-handoffs/)
