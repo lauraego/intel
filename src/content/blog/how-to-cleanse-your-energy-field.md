@@ -48,7 +48,7 @@ Tired means you used your energy. Drained means something took it.
 
 You sit in the car after a conversation and you can't move. You lie down and your mind keeps running but your body feels like lead.
 
-That's the feeling. You have felt it before. You'll feel it again unless you learn what it's and what to do about it.
+That's the feeling. You have felt it before. You'll feel it again unless you learn what it is and what to do about it.
 
 I go deeper on that in [Why Do I Feel Weird Today? The Signal in Your Body](https://intel.viralgrowthmedia.ai/blog/why-do-i-feel-weird-today).
 
@@ -94,11 +94,11 @@ You don't need to know where it came from. You only need to know if it's yours r
 
 Breath is the fastest reset you have.
 
-Inhale, hold, then exhale longer than you inhaled. The extended exhale tells your nervous system the threat is over.
+Inhale, hold, then exhale longer than you inhaled. Feel what drops when you do.
 
-Cold water on your wrists and the back of your neck. The vagus nerve runs close to the surface there. It responds before your mind catches up.
+Cold water on your wrists and the back of your neck. It pulls you out of the story and back into your body.
 
-Stand up and shake your hands. Your body stores charge in your extremities. Shaking releases it.
+Stand up and shake your hands. Move what you picked up.
 
 Say no to one thing before noon. A boundary isn't a conversation. It's a single word that keeps someone else's energy off your field.
 
