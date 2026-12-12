@@ -42,14 +42,13 @@ And inside the field, your energy doesn't stay with you. It drains toward whatev
 
 ## How do you know you are in one?
 
-You notice it in four places before you believe it.
+You notice it in three places before you believe it.
 
 - You wake up tired even after eight hours. Not the kind of tired that sleep fixes. The kind that means something pulled from you while you were under.
 - You keep having the same argument with different people. Different faces, same script. The words change. The tension doesn't.
 - You open your phone for one thing and look up forty minutes later with no memory of the time. The feed ate it. You didn't choose to give it away.
-- You feel watched inside your own home. No one is there. But the back of your neck knows.
 
-Any one of these is normal. Two is a signal. Three or four means you're standing inside a distortion field and mistaking it for life.
+Any one of these is normal. Two is a signal. All three means you're standing inside a distortion field and mistaking it for life.
 
 The field doesn't announce itself. It just changes what feels normal.
 
@@ -59,7 +58,7 @@ You can test it again later. Pick a moment when you're alone and still. No phone
 
 ## Who or what creates them?
 
-Some of them are built on purpose. Systems designed to hold your attention so your energy feeds something else. Social media platforms engineered to keep you scrolling past the point of tired. News cycles that rotate the same fear every 24 hours. Ads that track your emotional state and serve you the exact image that will keep you looking. These are intentional. Someone mapped the loop, built the trigger, and set it running.
+Some of them are built on purpose. Systems designed to hold your attention so your energy feeds something else. Social media platforms engineered to keep you scrolling past the point of tired. News cycles that rotate the same fear every 24 hours. Ads built to serve you the exact image that will keep you looking. These are intentional. Someone mapped the loop, built the trigger, and set it running.
 
 The other kind isn't intentional. It's a person running their own unprocessed pattern through you. The friend who calls only to dump. The coworker who needs your calm to regulate their panic. The family member who can't sit in silence so they fill the room with noise until you feel drained. They aren't trying to take anything from you. They just have no other way to discharge what they carry. So it lands on you.
 
@@ -77,7 +76,7 @@ Harvested is a static hum. No off switch. You ate. You slept. You did nothing ha
 
 The difference is in the recovery curve. Tired curves up. Harvested stays flat.
 
-If you wake up empty, look at your sleep. Look at your schedule. Look at your workload. If none of those explain it, you're dealing with a leak you can't see.
+If you wake up empty, look at your sleep. Look at your schedule. Look at your workload. If none of those explain it, and your doctor has ruled out your body, look at what is pulling on you.
 
 The leak has a direction. Tired energy stays inside your field until you spend it. Harvested energy gets pulled somewhere else before you even use it.
 
@@ -97,7 +96,7 @@ You have felt this. In a conversation that drained you for two days after. In a 
 
 Your body isn't guessing. It's reading the field.
 
-A distortion field feels different from normal tired. Normal tired comes after you give. Distortion feels like someone pulled a plug and you went from full to empty in seconds.
+A distortion field feels different from normal tired. Normal tired comes after you give. Distortion feels like someone pulled a plug.
 
 You already know the difference. You have just been told to ignore it.
 
@@ -119,6 +118,6 @@ Four steps stop the feed.
 
 3. Redirect your attention to something that has nothing to do with the situation. Your body. The wall. A single breath. The field can't hold without your focus.
 
-4. Let it starve. Don't check. Don't re-enter the conversation. Don't justify your silence. The field collapses in hours, not days, when you stop feeding it.
+4. Let it starve. Don't check. Don't re-enter the conversation. Don't justify your silence. The field weakens when you stop feeding it.
 
 You don't need to know where it came from to stop feeding it. You just need to see the shape of your own pattern first. That's what the [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) is for. It costs $55 one time. Eight sections. It shows you what your system has been running underneath the noise. You cross when you're ready.
