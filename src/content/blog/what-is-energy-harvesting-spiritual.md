@@ -21,6 +21,7 @@ hook: "You aren't drained. You're being harvested."
 forWho: "For anyone who feels exhausted for no clear reason and suspects something is pulling on them."
 answer:
   - "Spiritual energy harvesting is the extraction of your attention, emotion, and life force by systems or people that run on your output. Distortion fields are the invisible structures that keep you in a loop so the extraction never stops."
+related: ["why-do-i-feel-jealous-of-others-success"]
 ---
 You aren't leaking. You're being drained.
 
