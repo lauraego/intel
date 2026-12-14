@@ -21,7 +21,7 @@ hook: "You keep meeting the same person in different bodies."
 forWho: "For anyone who keeps attracting the same type of partner, friend, or boss and wants to see why."
 answer:
   - "The person isn't the pattern. The pattern is the pattern. Your system recognizes a role, not an individual, and it keeps casting new people into the same part."
-related: ["why-would-a-bank-just-close-my-account"]
+related: ["why-would-a-bank-just-close-my-account", "why-do-i-feel-dread-all-the-time"]
 ---
 You keep meeting the same person in different bodies. Different name. Different face. Same ending.
 

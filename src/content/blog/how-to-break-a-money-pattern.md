@@ -21,6 +21,7 @@ hook: "Your money ceiling isn't about the money."
 forWho: "For anyone who earns more and still feels stuck at the same number."
 answer:
   - "The ceiling is a pattern your system runs to stay safe. It repeats because the pattern is older than your current income. You break it by naming the pattern and changing one decision at the ceiling line."
+related: ["why-do-i-feel-dread-all-the-time"]
 ---
 You hit the same ceiling every time. Not close to it. The exact same ceiling. Three years ago. Last year. This year. That ceiling isn't the economy. It isn't your industry. It's a pattern your system runs to keep you safe. The pattern repeats because it's older than your current income. You break it by spotting what the pattern actually is and making one different decision the next time you reach that line.
 
