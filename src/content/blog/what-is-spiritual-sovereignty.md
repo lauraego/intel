@@ -21,6 +21,7 @@ hook: "You stop asking when you remember who chose this."
 forWho: "For anyone who feels exhausted by external approval and wants to reclaim their own authority."
 answer:
   - "Spiritual sovereignty is the state where you no longer outsource your decisions, identity, or worth to anyone outside yourself. It means your internal authority overrides every external opinion, institution, or pattern that once told you what was allowed. You operate from your own Scroll, not from someone else's script."
+related: ["why-is-god-silent-in-my-life"]
 ---
 You stop asking for permission and nobody notices.
 
