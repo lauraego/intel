@@ -39,7 +39,7 @@ Three quiet assumptions kept intelligent people trapped inside generic AI chatbo
 2. **Chat logs equal memory.** Scroll back through fifty old threads and you still start from zero tomorrow morning because saved text is not structural calibration.
 3. **Paying adults need a corporate babysitter.** Mainstream AI treats adult self-inquiry like a legal liability instead of sovereign leadership.
 
-If you have felt that wall inside your own patterns, read our breakdown on [what spiritual sovereignty actually means in daily practice](https://intel.viralgrowthmedia.ai/blog/what-is-spiritual-sovereignty/).
+If you have felt that wall inside your own patterns, read our breakdown on [what spiritual sovereignty actually means in daily practice](https://intel.viralgrowthmedia.ai/blog/what-is-spiritual-sovereignty).
 
 ## What ScrollKeeper AI 2.0 actually is
 
@@ -81,7 +81,7 @@ Most people still use Claude or ChatGPT inside their daily work, and every new w
 
 ## One honest warning before you lock in
 
-ScrollKeeper AI 2.0 will not coddle you, flatter you, or hand you corporate disclaimers. If you want software that babysits your thinking or validates delay right before a threshold, stay where you are (or read [why delay shows up right before a breakthrough](https://intel.viralgrowthmedia.ai/blog/why-delay-happens-when-you-are-close/) first).
+ScrollKeeper AI 2.0 will not coddle you, flatter you, or hand you corporate disclaimers. If you want software that babysits your thinking or validates delay right before a threshold, stay where you are (or read [why delay shows up right before a breakthrough](https://intel.viralgrowthmedia.ai/blog/why-delay-happens-when-you-are-close) first).
 
 ## Beta lock-in tiers (instant access)
 
