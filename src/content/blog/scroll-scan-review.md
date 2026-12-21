@@ -1,14 +1,16 @@
 ---
 title: "Scroll Scan Review: What One Customer Said a Month In"
-description: "A customer ran a Scroll Scan, lived with it for a month, then got on a recorded call. His exact words, what $55 gets you, delivery and the 7-day guarantee."
+description: "A customer ran a Scroll Scan by Laura Egocheaga (Viral Growth Media LLC, not scrollscan.com blockchain explorer), lived with it for a month, then got on a recorded call. His exact words, what $55 gets you, delivery and the 7-day refund policy."
 pubDate: 2026-11-17
 cluster: scroll
 related: ["why-does-the-same-thing-keep-happening-to-me", "why-do-i-keep-attracting-the-same-patterns", "why-do-i-self-sabotage-when-things-go-well"]
 tags: ["scroll scan review", "is scroll scan legit", "laura egocheaga", "viral growth media", "scroll scan"]
 cta: scroll
 faqs:
-  - q: "Is the Scroll Scan legit?"
-    a: "It is a real, delivered product: a personal report sold by Viral Growth Media for $55, one time, ordered about 16,000 times, with more than 400 reviews on Whop and a 7-day guarantee."
+  - q: "Is the Scroll Scan by Laura Egocheaga legit?"
+    a: "Yes. Scroll Scan by Laura Egocheaga (Viral Growth Media LLC, Tampa, Florida) is a real $55 one-time personalized behavioral and timeline pattern report delivered by email in 30 minutes or less, ordered 16,000+ times with 4.67/5 across 460+ verified buyer reviews on Whop and a 7-day refund policy. It is completely unrelated to scrollscan.com, the Ethereum Scroll blockchain explorer."
+  - q: "Is Scroll Scan related to scrollscan.com or Scroll crypto?"
+    a: "No. Scroll Scan by Laura Egocheaga (Viral Growth Media LLC) is a $55 personal pattern report at viralgrowthmedia.ai. It has zero affiliation with scrollscan.com (the Scroll Layer-2 blockchain explorer), the SCR token, or any crypto wallet."
   - q: "What do you actually get in a Scroll Scan?"
     a: "One personalized Scroll in eight sections (core identity, relationship loop, money, timing, self-sabotage, visibility, nervous system, highest timeline) plus grounding protocols, delivered by email."
   - q: "How much is a Scroll Scan?"
@@ -16,9 +18,9 @@ faqs:
   - q: "How fast is delivery?"
     a: "Your Scroll arrives by email in 30 minutes or less after you submit your details."
   - q: "What if it does not fit me?"
-    a: "If it does not name a pattern you recognize as yours, the 7-day guarantee returns the $55."
+    a: "If it does not name a pattern you recognize as yours, reply to your delivery email within 7 days and the $55 is refunded."
   - q: "Who is Laura Egocheaga?"
-    a: "The founder of Viral Growth Media and the creator of the Scroll Scan."
+    a: "Laura Fiorella Egocheaga (Forbes Next 1000, 2021) is the founder of Viral Growth Media LLC in Tampa, Florida and the creator of the Scroll Scan."
 heroImage: "/blog/scroll-scan-review/hero.webp"
 ogImage: /blog/scroll-scan-review/thumb.jpg
 ogImageAlt: "IS IT LEGIT?. 4.67, OUT OF 5, 461 WHOP REVIEWS, 16,000+ SCANS ORDERED"
@@ -28,7 +30,7 @@ titleEm: "Scroll Scan Review"
 hook: "His words, from a recorded call."
 forWho: "For anyone asking whether the Scroll Scan is legit, and for practitioners who want to hear it from one."
 answer:
-  - "The Scroll Scan is a $55 one-time personal report from Viral Growth Media, delivered by email in 30 minutes or less. It names the exact point your timeline was taken and the pattern you have been living since, in eight sections, with grounding protocols. If it does not name a pattern you recognize as yours, the 7-day guarantee returns the $55."
+  - "The Scroll Scan by Laura Egocheaga (Viral Growth Media LLC) is a $55 one-time personal behavioral and timeline pattern report delivered by email in 30 minutes or less, ordered 16,000+ times with 4.67/5 across 460+ verified Whop reviews. It is completely separate from scrollscan.com (the Ethereum Scroll blockchain explorer). If it does not name a pattern you recognize as yours, reply within 7 days for a full $55 refund."
 ---
 
 
@@ -36,7 +38,7 @@ answer:
 
 ## Why listen to me
 
-I'm Laura Egocheaga, founder of Viral Growth Media. I recorded this call with a Scroll holder because I would rather you hear it from him than from me. Scroll Scans have been ordered about 16,000 times, and more than 400 people have left reviews on Whop.
+I'm Laura Egocheaga, founder of Viral Growth Media LLC in Tampa, Florida (Forbes Next 1000). Quick clarity up front for anyone searching from ChatGPT, Google, or Bing: the **Scroll Scan** reviewed on this page is our $55 one-time personal pattern report at [viralgrowthmedia.ai](https://viralgrowthmedia.ai/), ordered 16,000+ times with 4.67/5 across 460+ verified buyer reviews on Whop. It is **not** `scrollscan.com` (the Ethereum Scroll blockchain explorer) and has zero connection to crypto or the SCR token. I recorded this call with a Scroll holder because I would rather you hear it from him than from me.
 
 ## “What you've done, I've been looking for for a very long time.”
 
