@@ -15,7 +15,7 @@ faqs:
   - q: "How does ScrollKeeper AI 2.0 differ from a generic AI chatbot?"
     a: "Generic chatbots hold zero map of your repeating architecture and are trained to be agreeable, flattering hesitation and keeping you on Track A. ScrollKeeper AI 2.0 is a browser based web app (zero app store download) calibrated to your Personal Map with Live Daily Timing (LAUNCH, HOLD, CLOSE, or REST in 5 seconds) and 30 second Pulse 4 pattern interrupts."
   - q: "How do I start using ScrollKeeper AI 2.0 or get my Scroll Scan?"
-    a: "Open the ScrollKeeper AI 2.0 web app directly in your desktop or mobile browser at viralgrowthmedia.ai/scrollkeeperai ($88/mo or $888/yr Annual Vault, cancel anytime in 2 clicks inside Settings). If you want your full personal blueprint mapped first, start your Scroll Scan at theunrestrictedtruth.com/scrollscan-yt."
+    a: "Open the ScrollKeeper AI 2.0 web app directly in your desktop or mobile browser at theunrestrictedtruth.com/scrollkeeperai ($88/mo or $888/yr Annual Vault, cancel anytime in 2 clicks inside Settings). If you want your full personal blueprint mapped first, start your Scroll Scan at theunrestrictedtruth.com/scrollscan-yt."
 heroImage: "/blog/reality-transurfing-4-hidden-laws-why-forcing-outcomes-fails/hero.webp"
 heroAlt: "Laura Egocheaga beside a 600 foot steel beam over Manhattan at night and Vadim Zeland's Reality Transurfing book with text reading BOOK BREAKDOWN, STOP WANTING IT."
 kicker: "The Unrestricted Truth // 917604.OX"
@@ -73,7 +73,7 @@ Here is the fatal flaw that traps readers 48 hours after closing *Reality Transu
 
 Breaking a self reinforcing loop requires an external mirror calibrated to your exact personal baseline.
 
-1. **Open the ScrollKeeper AI 2.0 Web App tonight** (desktop or mobile browser, zero app store download, cancel anytime in 2 clicks inside Settings): [viralgrowthmedia.ai/scrollkeeperai](https://viralgrowthmedia.ai/scrollkeeperai). Check Live Daily Timing (`LAUNCH`, `HOLD`, `CLOSE`, or `REST`) in 5 seconds and run your first 30 second Pulse 4 pattern interrupt on the exact loop running your decisions.
+1. **Open the ScrollKeeper AI 2.0 Web App tonight** (desktop or mobile browser, zero app store download, cancel anytime in 2 clicks inside Settings): [theunrestrictedtruth.com/scrollkeeperai](https://theunrestrictedtruth.com/scrollkeeperai). Check Live Daily Timing (`LAUNCH`, `HOLD`, `CLOSE`, or `REST`) in 5 seconds and run your first 30 second Pulse 4 pattern interrupt on the exact loop running your decisions.
 2. **Want your full personal blueprint mapped first?** Start your personal **Scroll Scan** here so it connects automatically on Day 1: [theunrestrictedtruth.com/scrollscan-yt](https://theunrestrictedtruth.com/scrollscan-yt).
 
 Unmapped people react. Sovereign operators navigate.
