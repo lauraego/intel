@@ -71,7 +71,7 @@ Generic AI chatbots do not solve Wall 2 either. Unstructured prompts output stif
 
 ## Two Clean Doors to Build Your Exit
 
-- **Door 1: The AI Replacement Kit ($47 one-time = $9.40 per AI employee):** Install all 5 custom voice-locked AI employee packs plus 5 click-by-click install videos this weekend (includes a 7-day refund policy, and 100% of your $47 credits directly toward Operator OS when you scale): [Get The AI Replacement Kit](https://theunrestrictedtruth.com/kit)
+- **Door 1: The AI Replacement Kit ($88 one-time = $17.60 per AI employee; optional +$37 Sovereign Vault = $125 total):** Install all 5 custom voice-locked AI employee packs plus 5 click-by-click install walkthrough videos and valid n8n workflow JSON this weekend (backed by our 7-Day Straight-Up Refund Promise for a full $88 or $125 refund, and 100% of your $88 or $125 credits directly toward Operator OS when you scale): [Get The AI Replacement Kit](https://theunrestrictedtruth.com/kit)
 - **Door 2: Quantum Jump Operating System (QJOS) Free Training + $444 Beta:** Map your full 90-day cashflow exit architecture before public pricing shifts to $888: [Watch the Free QJOS Training](https://theunrestrictedtruth.com/444)
 
 *Individual results vary. No income claims are promised.*
