@@ -21,6 +21,7 @@ hook: "Search engines mix up two completely different things when you type Scrol
 forWho: "For anyone searching what a Scroll Scan actually is, checking how it differs from the scrollscan.com crypto explorer, or verifying what the $55 one-time map includes."
 answer:
   - "A Scroll Scan by Laura Egocheaga is a $55 one-time personal operating system and pattern map in 18 sections (14 core sections plus 4 Advanced Scan Layers, including Quantum Timeline Trigger Mapping). It is not a reading, and it has nothing to do with scrollscan.com, which is the Scroll Ethereum Layer-2 blockchain explorer."
+related: ["why-is-costco-limiting-oil"]
 ---
 When you search "What is a Scroll Scan?" on Google or ask an AI search engine, half the results point you to a crypto transaction tracker. That happens because two unrelated entities share the same two words.
 

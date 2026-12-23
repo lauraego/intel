@@ -23,6 +23,7 @@ hook: "Unmapped people react. Sovereign operators navigate."
 forWho: "For builders, founders, and sovereign adults tired of hitting the exact same income ceiling and relationship wound despite reading every book."
 answer:
   - "Former Soviet quantum physicist Vadim Zeland mapped four mechanical laws in Reality Transurfing explaining why forcing an outcome makes it collapse. Backed by Princeton quantum mechanics (Hugh Everett III, 1957), Harvard Ironic Process Theory (Wegner, 1987), University of Chicago choking under pressure research (Beilock and Carr, 2001 and 2004), and two PNAS social contagion studies (Kramer 2014 on 689,003 users; Rathje 2021 showing +67% shares per outrage word), the real trap is the Inside the Jar Hijack: you cannot catch an active survival contract inside your own head without an external sovereign mirror."
+related: ["why-is-costco-limiting-oil"]
 ---
 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:14px;margin:0 0 28px 0;">
