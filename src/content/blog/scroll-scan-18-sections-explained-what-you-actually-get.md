@@ -21,6 +21,7 @@ hook: "18 sections. One map. No repeats."
 forWho: "For anyone who bought a Scroll Scan or is deciding whether to buy one."
 answer:
   - "A Scroll Scan is 18 sections: 14 core sections plus 4 Advanced Scan Layers. Each section maps a different part of your personal operating pattern. The facts say it's built through a proprietary mechanism, never explained."
+related: ["why-do-i-feel-guilty-for-wanting-things"]
 ---
 You get 18 sections. 14 core. 4 Advanced Scan Layers. That's what the product page says. But what that means is a map of your operating pattern, built through a mechanism that's never explained because the mechanism isn't the point. The point is what you do with it.
 
