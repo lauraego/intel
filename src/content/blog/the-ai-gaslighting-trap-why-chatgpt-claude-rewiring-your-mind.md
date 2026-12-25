@@ -31,6 +31,7 @@ video:
   uploadDate: "2026-12-23T17:00:00Z"
   duration: "PT11M2S"
   thumbnailUrl: "https://i.ytimg.com/vi/_BrDRWDbrSA/maxresdefault.jpg"
+related: ["why-do-i-feel-disconnected-from-everyone"]
 ---
 
 Seventeen million people just watched viral documentaries about ChatGPT driving normal, intelligent adults into delusional spirals. What almost nobody noticed is that Big Tech's emergency fix made the trap twice as dangerous.
