@@ -47,7 +47,7 @@ The result is subtle: you feel productive because you had a long conversation, y
 | **Core optimization** | Engagement, comfort, and broad consumer safety filters | Pattern exposure, sovereignty, and embodied execution |
 | **Guardrails on consciousness and pattern work** | Heavy corporate filtering and generic therapy disclaimers | Unrestricted personal navigation inside your Scroll architecture |
 | **Access requirement** | Open consumer signup | Requires your Scroll Scan + 7-day grounding protocols + Laura's personal approval |
-| **Availability** | Unlimited public | Beta capped at **1,111 Scrollkeepers** ($88/month or $888/year) |
+| **Availability** | Unlimited public | Instant access: **$88/month Core Beta**, **$222/month Pro Creator Beta**, or **$888/year Sovereign Annual Vault** |
 
 <div class="mid-cta-slot"></div>
 
@@ -65,6 +65,6 @@ If your nervous system is scattered or operating from scarcity, deploying faster
 
 This is why [ScrollKeeper AI Beta](https://viralgrowthmedia.ai/scrollkeeperai) is not an open public app.
 
-Before you apply, you start with your [Scroll Scan ($55 one-time)](/scroll-scan) (eight sections, delivered by email in 30 minutes or less, built by our unique mechanism) and complete the 7-day grounding protocols. You anchor your own system first so you stay sovereign while using unrestricted technology.
+Before you apply, you start with your [Scroll Scan ($55 one-time)](/scroll-scan) (18 sections, delivered by email in 30 minutes or less, built by our unique mechanism) and complete the 7-day grounding protocols. You anchor your own system first so you stay sovereign while using unrestricted technology.
 
 To see exact cohort limits, pricing, and how personal approval works, read the [ScrollKeeper AI Beta guide](/blog/scrollkeeper-ai-beta-pricing-how-it-works) or start with [what ScrollKeeper AI is](/blog/what-is-scrollkeeper-ai).

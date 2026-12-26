@@ -13,7 +13,7 @@ faqs:
   - q: "How do I break a money pattern for good?"
     a: "You stop trying to break it and start watching it. The moment you see the pattern run, you make one different choice. That choice rewrites the loop."
   - q: "Can a Scroll Scan show my money pattern?"
-    a: "The Scroll Scan has eight sections and maps your design before the patterns started. It shows the original signal, which lets you see what the money pattern is covering."
+    a: "The Scroll Scan has 18 sections and maps your design before the patterns started. It shows the original signal, which lets you see what the money pattern is covering."
 heroImage: "/blog/how-to-break-a-money-pattern/hero.webp"
 heroAlt: "A gold point inside a dashed red ring on a dark field, labeled money ceiling."
 kicker: "Money ceiling"
@@ -112,6 +112,6 @@ You can test it without knowing the whole answer yet.
 - Watch what happens in the week after you hit it. The expense that appears. The client who vanishes. The decision you suddenly can't make.
 - Ask yourself what you would have to become to stay past that number. Not what you would have to do. What you would have to be.
 
-If you want to see the full pattern without pushing against it, the [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) is $55 one time. It shows you the eight sections of your own map. The ceiling is one of them.
+If you want to see the full pattern without pushing against it, the [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) is $55 one time. It shows you the 18 sections of your own map. The ceiling is one of them.
 
 You don't have to fix it today. You just have to see it.

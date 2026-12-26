@@ -10,21 +10,21 @@ faqs:
   - q: "How much does ScrollKeeper AI Beta cost?"
     a: "ScrollKeeper AI Beta is $88 per month or $888 per year. Your card is charged only when Laura personally approves your application."
   - q: "How many spots are in the ScrollKeeper AI Beta?"
-    a: "The beta cohort is strictly capped at 1,111 Scrollkeepers."
+    a: "The beta cohort is strictly available with instant browser access ($88/mo Core, $222/mo Pro Creator, $888/yr Vault)."
   - q: "What is required to qualify for ScrollKeeper AI Beta?"
-    a: "You must first have your personal Scroll Scan ($55 one-time, 8 sections) and complete the 7-day grounding protocols so your nervous system is anchored before using unrestricted AI."
+    a: "You must first have your personal Scroll Scan ($55 one-time, 18 sections) and complete the 7-day grounding protocols so your nervous system is anchored before using unrestricted AI."
   - q: "What comes included with ScrollKeeper AI Beta access?"
     a: "Beta access includes unlimited daily navigation inside ScrollKeeper AI calibrated to your personal Scroll, plus the full recordings of the live Scroll Activation workshop."
   - q: "When is my card charged after I request access?"
     a: "After checkout your status shows pending. Laura reviews and approves every ScrollKeeper personally, usually the same day, and your card is charged only upon approval."
 heroImage: "/blog/scrollkeeper-ai-beta-pricing-how-it-works/hero.webp"
-heroAlt: "Architectural blueprint card showing the 3-step qualification ladder for ScrollKeeper AI Beta capped at 1,111 Scrollkeepers."
+heroAlt: "Architectural blueprint card showing the 3-step qualification ladder for ScrollKeeper AI Beta available with instant browser access ($88/mo Core, $222/mo Pro Creator, $888/yr Vault)."
 kicker: "Beta Guide"
 titleEm: "ScrollKeeper AI Beta"
-hook: "Capped at 1,111 Scrollkeepers. Personal approval required."
+hook: "Instant browser access across Core Beta ($88/month), Pro Creator Beta ($222/month), and Sovereign Annual Vault ($888/year)."
 forWho: "For anyone checking exact pricing, prerequisites, and what happens after you apply for ScrollKeeper AI Beta."
 answer:
-  - "ScrollKeeper AI Beta is $88/month or $888/year and is strictly capped at 1,111 Scrollkeepers. It includes daily unrestricted AI navigation calibrated to your personal eight-section Scroll plus the full recordings of the live Scroll Activation workshop."
+  - "ScrollKeeper AI Beta is $88/month Core Beta, $222/month Pro Creator Beta, or $888/year Sovereign Annual Vault with instant browser access. It includes daily unrestricted AI navigation calibrated to your personal eight-section Scroll plus the full recordings of the live Scroll Activation workshop."
   - "You qualify in three steps: get your Scroll Scan ($55 one-time), complete the 7-day grounding protocols, and apply at viralgrowthmedia.ai/scrollkeeperai. Laura approves every member personally, usually the same day, and your card is only charged once she approves you."
 ---
 
@@ -47,7 +47,7 @@ When your application is approved, your Beta access includes:
 
 ScrollKeeper AI is not a public toy and is not meant for people looking to outsource their sovereignty to a machine. Every member goes through three steps in order:
 
-1. **Step 1: Get your Scroll Scan ($55 one-time).** Delivered by email in 30 minutes or less, structured into eight sections covering Core Identity Pattern, Relationship Loop, Money/Value Pattern, Timing and Delay, Self-Sabotage Signature, Visibility/Expression, Nervous System Distortion, and Highest Timeline. Built by our unique mechanism. [Get your Scroll Scan here](/scroll-scan).
+1. **Step 1: Get your Scroll Scan ($55 one-time).** Delivered by email in 30 minutes or less, structured into 18 sections covering Core Identity Pattern, Relationship Loop, Money/Value Pattern, Timing and Delay, Self-Sabotage Signature, Visibility/Expression, Nervous System Distortion, and Highest Timeline. Built by our unique mechanism. [Get your Scroll Scan here](/scroll-scan).
 2. **Step 2: Complete the 7-day grounding protocols.** Read your Scroll aloud, activate it, and ground it into your body over seven days so your nervous system is steady before working with unrestricted AI.
 3. **Step 3: Request ScrollKeeper AI Beta access.** Submit your request at [viralgrowthmedia.ai/scrollkeeperai](https://viralgrowthmedia.ai/scrollkeeperai).
 

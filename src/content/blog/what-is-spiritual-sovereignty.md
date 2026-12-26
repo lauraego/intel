@@ -132,6 +132,6 @@ Isolation protects a wound. Sovereignty protects a boundary.
 
 If you have never seen your own design clearly, you can't tell the difference. You don't know what is yours to protect and what is just noise you picked up along the way.
 
-That's where a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) comes in. It's a map of who you're before the world told you who to be. $55. 8 sections. One look at the original signal.
+That's where a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) comes in. It's a map of who you're before the world told you who to be. $55. 18 sections. One look at the original signal.
 
 You cross when you're ready.

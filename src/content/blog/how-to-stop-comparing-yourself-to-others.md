@@ -121,6 +121,6 @@ Stop trying to fix yourself out of the comparison. That's more effort aimed at t
 
 3. Ask one question with no answer required. "What was I doing before I looked over there?" You don't need to answer it. The question itself pulls your attention back to your own axis.
 
-4. Let a tool show you what you can't see from inside the loop. A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It has 8 sections, always 8. It's made for anyone who wants to see their own map without guessing. That's all it does. It shows you the map.
+4. Let a tool show you what you can't see from inside the loop. A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It has 18 sections, always 8. It's made for anyone who wants to see their own map without guessing. That's all it does. It shows you the map.
 
 You don't need to work harder at holding your timeline. You need to stop treating someone else's timeline as the correct one. The effort was never the problem. The direction was.

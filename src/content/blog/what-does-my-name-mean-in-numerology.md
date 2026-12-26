@@ -126,7 +126,7 @@ You won't find the method here. Your Scroll doesn't explain its calculations to 
 
 Because you were born with a Scroll, chosen before you incarnated, and your Scroll opens with your name.
 
-Your name is one of four coordinates no mimic can edit. The other three, and the eight sections they open, are in [what's inside a Scroll Scan](/scroll-scan).
+Your name is one of four coordinates no mimic can edit. The other three, and the 18 sections they open, are in [what's inside a Scroll Scan](/scroll-scan).
 
 Your birth date, your birth place and your exact time of birth are the other three. They are inputs, not opinions.
 

@@ -14,7 +14,7 @@ faqs:
   - q: "Is feeling nervous before a big move a sign I should stop?"
     a: "Usually the opposite. When you step outside an old identity ceiling, your nervous system flags unfamiliar territory as danger. Learning to hold that charge as excitement instead of retreating is what breaks the self-sabotage loop."
   - q: "How does a Scroll Scan help with nerves and comparison?"
-    a: "Your Scroll Scan ($55 one-time, 8 sections) maps your exact Nervous System Distortion, Timing and Delay, Visibility/Expression, and Self-Sabotage Signature so you recognize when a spike is just an old ceiling trying to pull you back."
+    a: "Your Scroll Scan ($55 one-time, 18 sections) maps your exact Nervous System Distortion, Timing and Delay, Visibility/Expression, and Self-Sabotage Signature so you recognize when a spike is just an old ceiling trying to pull you back."
 heroImage: "/blog/how-to-turn-nerves-into-excitement/hero.webp"
 heroAlt: "Minimal dark editorial diagram showing a neutral electric pulse splitting from anxious threat into focused forward momentum."
 kicker: "Nervous System"
@@ -78,6 +78,6 @@ Next time nerves spike before a visible move:
 
 ## Knowing Your Exact Ceiling Before It Fires
 
-If you notice nerves and comparison hitting right when things start working, you are likely running into a repeating identity pattern rather than a lack of skill. See our guide on [why you self-sabotage when things go well](/blog/why-do-i-self-sabotage-when-things-go-well) or map your full Nervous System Distortion, Timing and Delay, and Self-Sabotage Signature inside your [Scroll Scan ($55 one-time, 8 sections)](/scroll-scan).
+If you notice nerves and comparison hitting right when things start working, you are likely running into a repeating identity pattern rather than a lack of skill. See our guide on [why you self-sabotage when things go well](/blog/why-do-i-self-sabotage-when-things-go-well) or map your full Nervous System Distortion, Timing and Delay, and Self-Sabotage Signature inside your [Scroll Scan ($55 one-time, 18 sections)](/scroll-scan).
 
 Once you have your map, [ScrollKeeper AI](https://viralgrowthmedia.ai/scrollkeeperai) lets you decode spikes in real time so you stay in execution instead of spiraling back into delay.

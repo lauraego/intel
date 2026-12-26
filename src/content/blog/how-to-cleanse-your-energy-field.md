@@ -143,7 +143,7 @@ That isn't a failure of the cleanse. That's a signal you're ignoring. The field 
 
 The people who stop feeling drained aren't the ones with the strongest cleanse. They're the ones who stopped walking into the same rooms. They recognized the pattern before the weight landed.
 
-You can learn to recognize yours too. [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. Eight sections. It shows you the shape of your field so you know when something doesn't belong.
+You can learn to recognize yours too. [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. 18 sections. It shows you the shape of your field so you know when something doesn't belong.
 
 Then you maintain it. ScrollKeeper AI costs $88 per month during the V2 beta. It tracks what shows up and what leaves. It helps you see the repeat visitors before they sit down.
 

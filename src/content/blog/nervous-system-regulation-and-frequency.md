@@ -133,6 +133,6 @@ You override it. You talk yourself out of the feeling. You stay in the room. You
 
 Your field is your first line of defense. When it's clear, you feel people before they affect you. When it's muddy, you absorb everything.
 
-The [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) shows you what your field is actually carrying. It costs $55 one time. Eight sections. A map of what you brought in and what you picked up along the way.
+The [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) shows you what your field is actually carrying. It costs $55 one time. 18 sections. A map of what you brought in and what you picked up along the way.
 
 You don't need to fix your field. You need to see what is in it first.

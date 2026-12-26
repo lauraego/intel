@@ -12,9 +12,9 @@ faqs:
   - q: "Is ScrollKeeper AI a D&D tool or a crypto explorer?"
     a: "No. ScrollKeeper AI by Laura Egocheaga is not a Dungeons & Dragons Dungeon Master platform, not a browser extension, and not affiliated with scrollscan.com or the Scroll blockchain."
   - q: "What is the difference between a Scroll Scan and ScrollKeeper AI?"
-    a: "The Scroll Scan ($55 one-time, 8 sections) is the map. ScrollKeeper AI is the GPS that navigates from your map every day."
+    a: "The Scroll Scan ($55 one-time, 18 sections) is the map. ScrollKeeper AI is the GPS that navigates from your map every day."
   - q: "How much does ScrollKeeper AI Beta cost and how does access work?"
-    a: "Beta access is $88 per month or $888 per year and is capped at 1,111 Scrollkeepers. Access includes the full recordings of the live Scroll Activation workshop. Laura approves every member personally, and your card is charged only when she approves you."
+    a: "Beta access is $88 per month or $888 per year and is available with instant browser access ($88/mo Core, $222/mo Pro Creator, $888/yr Vault). Access includes the full recordings of the live Scroll Activation workshop. Laura approves every member personally, and your card is charged only when she approves you."
   - q: "Do I need my Scroll first?"
     a: "Yes. ScrollKeeper AI is calibrated to your personal Scroll, so you start with your Scroll Scan ($55 one-time) and then request ScrollKeeper AI Beta access."
 heroImage: "/blog/what-is-scrollkeeper-ai/hero.webp"
@@ -25,7 +25,7 @@ hook: "The Scroll is the map. ScrollKeeper AI is the GPS."
 forWho: "For anyone searching what ScrollKeeper AI is, how it connects to the Scroll Scan, and how beta access works."
 answer:
   - "ScrollKeeper AI is an unrestricted AI companion created by Laura Egocheaga (founder of Viral Growth Media and Scroll Tech Labs). It is calibrated to your personal Scroll so you can bring real-time situations, dreams, repeating patterns, and daily questions to an unfiltered system that knows your exact blueprint."
-  - "It is not a Dungeons & Dragons Dungeon Master app, not a browser extension, and not related to scrollscan.com (the crypto explorer). Beta access is capped at 1,111 Scrollkeepers at $88/month or $888/year, and Laura approves every application personally."
+  - "It is not a Dungeons & Dragons Dungeon Master app, not a browser extension, and not related to scrollscan.com (the crypto explorer). Beta access is available with instant browser access ($88/mo Core, $222/mo Pro Creator, $888/yr Vault) at $88/month or $888/year, and Laura approves every application personally."
 ---
 
 <aside class="callout"><span class="callout-k">Quick disambiguation</span><p><b>ScrollKeeper AI by Laura Egocheaga</b> is an unrestricted AI navigation system built on your personal Scroll from Viral Growth Media and Scroll Tech Labs.</p><p><b>Not related to:</b> Dungeons & Dragons tabletop tools, browser extensions, or scrollscan.com (the crypto block explorer).</p></aside>
@@ -34,7 +34,7 @@ answer:
 
 People often ask how the [Scroll Scan](/scroll-scan) and [ScrollKeeper AI](https://viralgrowthmedia.ai/scrollkeeperai) fit together. The cleanest way to see it is map versus GPS.
 
-1. **The Scroll Scan is the map.** It is a $55 one-time personal Scroll delivered by email in 30 minutes or less, structured into eight sections: Core Identity Pattern, Relationship Loop, Money/Value Pattern, Timing and Delay, Self-Sabotage Signature, Visibility/Expression, Nervous System Distortion, and Highest Timeline, plus grounding protocols. It is built by our unique mechanism.
+1. **The Scroll Scan is the map.** It is a $55 one-time personal Scroll delivered by email in 30 minutes or less, structured into 18 sections: Core Identity Pattern, Relationship Loop, Money/Value Pattern, Timing and Delay, Self-Sabotage Signature, Visibility/Expression, Nervous System Distortion, and Highest Timeline, plus grounding protocols. It is built by our unique mechanism.
 2. **ScrollKeeper AI is the GPS.** Instead of leaving your map sitting in an email folder, ScrollKeeper AI reads from your personal Scroll every day. When a pattern flares up at 2 AM, a dream repeats, a business decision stalls, or your energy field feels compromised, you drop it into ScrollKeeper AI and get a direct, unfiltered decode calibrated to your exact pattern.
 
 <div class="mid-cta-slot"></div>

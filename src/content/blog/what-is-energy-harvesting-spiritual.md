@@ -121,4 +121,4 @@ Four steps stop the feed.
 
 4. Let it starve. Don't check. Don't re-enter the conversation. Don't justify your silence. The field weakens when you stop feeding it.
 
-You don't need to know where it came from to stop feeding it. You just need to see the shape of your own pattern first. That's what the [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) is for. It costs $55 one time. Eight sections. It shows you what your system has been running underneath the noise. You cross when you're ready.
+You don't need to know where it came from to stop feeding it. You just need to see the shape of your own pattern first. That's what the [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) is for. It costs $55 one time. 18 sections. It shows you what your system has been running underneath the noise. You cross when you're ready.

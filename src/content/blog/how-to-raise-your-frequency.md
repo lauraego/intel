@@ -132,6 +132,6 @@ That's your baseline. Not a list of steps. One signal. One reset. Done.
 
 When you know your baseline, you can stop guessing what your system needs. You can stop buying another practice to fix something you never mapped.
 
-A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) does that mapping for you. It is $55 one time, in 8 sections. The Scroll is the map. You walk away knowing what your system actually runs on.
+A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) does that mapping for you. It is $55 one time, in 18 sections. The Scroll is the map. You walk away knowing what your system actually runs on.
 
 Not another routine. The one routine that fits.

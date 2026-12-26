@@ -130,6 +130,6 @@ A mistake you learn from once. A map you follow until you read it right. The rep
 
 You don't need to diagnose what is wrong with you. You need to decode what is already written. Your Scroll carries the layout. The repeats are just the landmarks.
 
-[Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It shows you your pattern in 8 sections, the architecture underneath the loop. The Scroll is the map.
+[Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It shows you your pattern in 18 sections, the architecture underneath the loop. The Scroll is the map.
 
 You stop asking what is broken. You start reading where you are.

@@ -132,6 +132,6 @@ Here's the way out. Four steps. No journaling for its own sake. No symbol dictio
 
 4. Take that action before you sleep again. The loop closes when the waking world answers what the dream world keeps asking. You'll know it worked because the dream doesn't return.
 
-If the pattern keeps showing up and you can't find the thread, there's a tool that maps the part of you that chose the pattern before you arrived. It's called a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint). It costs $55 one time. Eight sections. It shows you what you came here to run.
+If the pattern keeps showing up and you can't find the thread, there's a tool that maps the part of you that chose the pattern before you arrived. It's called a [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint). It costs $55 one time. 18 sections. It shows you what you came here to run.
 
 The dream stops when you answer it. Not when you understand it. When you answer it.

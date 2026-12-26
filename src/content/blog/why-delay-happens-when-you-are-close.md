@@ -134,6 +134,6 @@ Stop scrolling and do this.
 
 3. Tell one person out loud what you're about to do. Not a goal. The next action. The act of speaking it changes the circuit. Your nervous system treats a spoken commitment differently than a thought.
 
-4. If the same delay keeps returning in different forms, the pattern isn't in the task. It's in your design. A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time and has 8 sections. It shows you what your own design is running on. You don't need to understand how it works. You just need to see what it shows you.
+4. If the same delay keeps returning in different forms, the pattern isn't in the task. It's in your design. A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time and has 18 sections. It shows you what your own design is running on. You don't need to understand how it works. You just need to see what it shows you.
 
 The delay isn't a wall. It's a door you have been standing in front of.

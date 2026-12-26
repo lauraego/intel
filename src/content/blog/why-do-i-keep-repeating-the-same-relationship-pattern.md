@@ -124,7 +124,7 @@ The person becomes irrelevant. Not cold. Just no longer the center of the story.
 
 Now you have a clean question instead of a wound. What does the pattern need from you to survive? Answer that and the loop has nothing to hold onto.
 
-A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It has 8 sections, always 8. It's made by my unique mechanism. The Scroll is the map you brought in, not the one you picked up along the way. ScrollKeeper is the GPS.
+A [Scroll Scan](https://viralgrowthmedia.ai/quantum-destiny-blueprint) costs $55 one time. It has 18 sections, always 8. It's made by my unique mechanism. The Scroll is the map you brought in, not the one you picked up along the way. ScrollKeeper is the GPS.
 
 You don't need to fix anything. You just need to see which one is yours.
 
