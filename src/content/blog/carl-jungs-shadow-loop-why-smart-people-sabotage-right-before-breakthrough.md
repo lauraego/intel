@@ -29,7 +29,7 @@ video:
   uploadDate: "2026-12-22T17:00:00Z"
   duration: "PT8M"
   thumbnailUrl: "https://i.ytimg.com/vi/8KY2ce8RBEY/maxresdefault.jpg"
-related: ["why-do-i-feel-guilty-for-wanting-things"]
+related: ["why-do-i-feel-guilty-for-wanting-things", "why-do-i-feel-disconnected-from-myself"]
 ---
 
 Smart, disciplined operators rarely blow up a breakthrough because they lack intelligence, information, or desire. They stall, discount their prices, rewrite an already-ready launch at 10:40 PM, or pick a sudden relational fight because an unconscious neural circuit fires 7 to 10 seconds before conscious willpower even notices it decided.
