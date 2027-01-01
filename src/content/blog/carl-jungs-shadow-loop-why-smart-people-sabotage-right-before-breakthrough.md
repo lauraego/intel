@@ -97,7 +97,7 @@ In the documentary, we compare both responses side by side on a Tuesday night at
 ## Two Clean Doors Forward
 
 1. **ScrollKeeper AI 2.0 Browser Web App:** Runs straight in your desktop or mobile browser (zero app store download). Core Beta is $88/month ($2.93/day, cancel in 2 clicks inside Settings), or lock the Sovereign Annual Vault at $888/year and save $168. [Open ScrollKeeper AI 2.0](https://theunrestrictedtruth.com/scrollkeeperai)
-2. **Personal Scroll Scan Blueprint:** Want your complete 8-section personal contract map emailed to you in 30 minutes first? Grab your one-time $55 Scroll Scan (backed by our 7-day refund policy) so every core pattern plugs directly into your daily decodes. [Order Your Personal Scroll Scan](https://theunrestrictedtruth.com/scrollscan-yt)
+2. **Personal Scroll Scan Blueprint:** Want your complete 8-section personal contract map emailed to you in 30 minutes first? Grab your one-time $55 Scroll Scan (backed by our 7-Day Spoken Promise: complete all 7 Grounding Protocol days within 14 days) so every core pattern plugs directly into your daily decodes. [Order Your Personal Scroll Scan](https://theunrestrictedtruth.com/scrollscan-yt)
 
 ---
 

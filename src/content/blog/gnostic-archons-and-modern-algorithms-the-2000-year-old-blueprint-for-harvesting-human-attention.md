@@ -95,7 +95,7 @@ Deleting an app for a weekend collapses in twelve seconds because willpower alwa
 
 You cannot sever an extraction loop until you see the exact personal contract underneath why your nervous system takes the bait.
 
-- **Start Here ($55 One-Time Personal Scroll Scan):** Receive your complete 8-section personal contract blueprint emailed in 30 minutes, backed by our 7-day refund policy: [Claim Your Personal Scroll Scan](https://theunrestrictedtruth.com/scrollscan-yt)
+- **Start Here ($55 One-Time Personal Scroll Scan):** Receive your complete 8-section personal contract blueprint emailed in 30 minutes, backed by our 7-Day Spoken Promise (complete all 7 Grounding Protocol days within 14 days): [Claim Your Personal Scroll Scan](https://theunrestrictedtruth.com/scrollscan-yt)
 - **Daily 30-Second Pattern Radar Intercepts (ScrollKeeper AI 2.0 Browser Web App):** Runs straight in your desktop or mobile browser with zero app store download. Core Beta is $88/month (cancel in 2 clicks inside Settings) or $888/year Sovereign Annual Vault (save $168): [Open ScrollKeeper AI 2.0](https://theunrestrictedtruth.com/scrollkeeperai)
 
 They cannot harvest voltage you refuse to leak.

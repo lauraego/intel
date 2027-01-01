@@ -103,6 +103,6 @@ Once the waking boundary closes in real life, the REM Replay Loop finally goes q
   Open the Dream Decode Engine straight in your desktop or mobile browser in seconds (zero app store download). Core Beta is $88/month ($2.93/day, cancel in 2 clicks inside Settings) or lock the Sovereign Annual Vault at $888/year and save $168: [Open ScrollKeeper AI 2.0](https://theunrestrictedtruth.com/scrollkeeperai)
 
 - **Door 2: Personal Scroll Scan ($55 One-Time)**
-  Want your complete 8-section personal contract blueprint emailed in 30 minutes first so every hidden loyalty, blind spot, and repeating loop plugs directly into your daily decodes? Backed by our 7-day refund policy: [Order Your Personal Scroll Scan](https://theunrestrictedtruth.com/scrollscan-yt)
+  Want your complete 8-section personal contract blueprint emailed in 30 minutes first so every hidden loyalty, blind spot, and repeating loop plugs directly into your daily decodes? Backed by our 7-Day Spoken Promise (complete all 7 Grounding Protocol days within 14 days): [Order Your Personal Scroll Scan](https://theunrestrictedtruth.com/scrollscan-yt)
 
 A recurring dream is not an omen to fear. It is an unread message waiting for one waking decision.
