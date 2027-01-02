@@ -55,6 +55,7 @@ const productLd = {
     },
   },
   url: 'https://intel.viralgrowthmedia.ai/scroll-scan',
+  image: 'https://intel.viralgrowthmedia.ai/img/og/inside-scroll-scan-18-sections-og-1200x630.jpg',
   offers: {
     '@type': 'Offer',
     price: '55',
@@ -67,7 +68,7 @@ const productLd = {
 
 const endHtml = `<h2>See your own Scroll.</h2><p>Four coordinates. 18 sections. Grounding protocols. In your inbox in 30 minutes or less.</p>`;
 ---
-<Base title={title} description={description} faqs={faqs}>
+<Base title={title} description={description} faqs={faqs} og="/img/og/inside-scroll-scan-18-sections-og-1200x630.jpg" ogAlt="Inside a Scroll Scan: breakdown of all 18 sections, 7-day protocol, and instant delivery for $55" image="/img/og/inside-scroll-scan-18-sections-og-1200x630.webp" imageAlt="Inside a Scroll Scan: breakdown of all 18 sections, 7-day protocol, and instant delivery for $55">
   <script type="application/ld+json" set:html={JSON.stringify(productLd)} />
   <div class="progress"></div>
   <section class="ss-hero"><div class="ss-inner"><div class="box">
@@ -77,6 +78,7 @@ const endHtml = `<h2>See your own Scroll.</h2><p>Four coordinates. 18 sections. 
 
   <main class="wrap">
     <Byline date={pubDate} minutes={4} />
+    <figure style="margin:14px 0 22px"><img src="/img/og/inside-scroll-scan-18-sections-og-1200x630.webp" alt="Inside a Scroll Scan: breakdown of all 18 sections, 7-day protocol, and instant delivery for $55" width="1200" height="630" loading="eager" fetchpriority="high" style="width:100%;height:auto;border-radius:10px;border:1px solid rgba(212,175,55,.45);display:block" /></figure>
     <p class="hook">Here is exactly what you get, what it costs, how it arrives and who to email if something goes wrong.</p>
     <div class="answer"><div class="k">The short answer</div>
       <p>A Scroll Scan is a one-time <b>$55</b> purchase. You submit four details you already have: your full name, birth date, birth location and exact birth time.</p>

@@ -42,6 +42,7 @@ const faqLd = faqs?.length ? {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
   <title>{title}</title>
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   <link rel="alternate" type="application/rss+xml" title="Intel — Viral Growth Media" href="/rss.xml" />
@@ -52,8 +53,8 @@ const faqLd = faqs?.length ? {
   <meta property="og:site_name" content="Intel by Viral Growth Media" />
   {ogImage && <meta property="og:image" content={ogImage} />}
   {ogImage && <meta property="og:image:type" content={ogType} />}
-  {ogImage && <meta property="og:image:width" content="1600" />}
-  {ogImage && <meta property="og:image:height" content="900" />}
+  {ogImage && <meta property="og:image:width" content={ogImage.includes('1200x630') ? '1200' : '1600'} />}
+  {ogImage && <meta property="og:image:height" content={ogImage.includes('1200x630') ? '630' : '900'} />}
   {ogImage && ogImageAlt && <meta property="og:image:alt" content={ogImageAlt} />}
   <meta name="twitter:card" content="summary_large_image" />
   {ogImage && <meta name="twitter:image" content={ogImage} />}
